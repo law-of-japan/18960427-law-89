@@ -1,0 +1,48 @@
+schemaVersion: loj-history/v1alpha1
+record:
+  id: 18960427-law-89
+  label: 民法
+sources:
+- id: kanpo
+  kind: promulgation
+  title: 明治二十九年四月二十七日官報號外
+  uri: https://dl.ndl.go.jp/pid/2947124/1/10
+  glyphPreservation: preserved
+  fixed: docs/sources/10.jpg SHA-256 3a42171cb874d9d9f79f8b9566c7f1c602e9de0dd91e8f658751e84b236d4229 / docs/sources/11.jpg SHA-256 96f5a6ea6947afc045d2918f49309c11c449eeb290ca76dc544688f22aa1c021
+    / docs/sources/12.jpg SHA-256 91e9368b22c34e10901e96737c1c52d71177dfbb334230c79dd63f61afdbc3e5 / docs/sources/13.jpg SHA-256 5fafd4df80581170cb6fdad5b1ebaf0d48d6a4998caf0482236c2b7bfd0a0f18
+    / docs/sources/14.jpg SHA-256 2537c2b8b0653dfef489adcbede2c4bb5c34f93309fadc13354b93c4351482a1
+- id: transcription
+  kind: other
+  title: Wikisource 官報（1896年04月27日）第11〜14コマの翻刻
+  uri: https://ja.wikisource.org/wiki/%E5%AE%98%E5%A0%B1_%281896%E5%B9%B404%E6%9C%8827%E6%97%A5%29
+  glyphPreservation: unknown
+relations: []
+revisions:
+- id: 7m3x9k2t
+  label: 制定時
+  origin: enactment
+  effective:
+    state: unknown
+    reason: 施行期日を定める勅令と未照合
+    verification:
+      state: unverified
+      reason: 施行期日を定める勅令と未照合
+  applicability:
+    state: unsurveyed
+  text:
+    status: partial
+    sources:
+    - source: kanpo
+      locator: 号外2〜9頁
+    glyphCheck: unverified
+    correctionsSurveyed:
+      state: unsurveyed
+      reason: 官報正誤は未調査
+    gaps:
+    - text: 別冊前の規定および第百三十四條以降
+    glyphNotes: versions/7m3x9k2t/glyphs.yaml
+  status: active
+coverage:
+  state: unconfirmed
+  knownGaps:
+  - text: 制定後の改正は未収録
