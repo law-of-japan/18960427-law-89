@@ -9,14 +9,20 @@ sourceChecks:
   glyphPreservation: preserved
   evidence:
   - source: kanpo
-    locator: 号外1〜9頁
+    locator: 号外1〜36頁
   note: 紙面画像を固定。Wikisourceの対応ページを下書きに使用。全字形と官報正誤は未照合。
 - source: transcription
   glyphPreservation: unknown
   evidence:
   - source: transcription
-    locator: 底本第11〜14コマに対応するPage名前空間の翻刻
+    locator: 第10〜28コマの翻刻
   note: 本文入力の下書き。互換漢字の選択は個別の字体注記に候補として残した。
+- source: jahis
+  glyphPreservation: unknown
+  evidence:
+  - source: jahis
+    locator: 制定時の旧字体本文・第一條から第七百二十四條
+  note: 全724条を条ごとに突合。字の脱落・重複は官報を確認し、第二百一條第一項、第五百六十八條第三項を修正。字体の差は一律に置換していない。
 mappings:
 - commit: cb1c22639b905e3392f3bfb485ed52bd6b73c80d
   revisions: []
@@ -257,5 +263,17 @@ differences:
   evidence:
   - source: kanpo
     locator: 号外9頁 第百三十三條
+  verification:
+    state: confirmed
+- revision: 7m3x9k2t
+  class: omission
+  scope:
+    text: 第一編第四章第五節第百三十四條から第三編第五章第七百二十四條まで
+  legacy:
+    commit: da37dbc11641ca915e19181661b1d7773e11726e
+    path: part1/chapter4/section5.md
+  evidence:
+  - source: kanpo
+    locator: 号外9〜36頁
   verification:
     state: confirmed

@@ -20,8 +20,13 @@ sources:
     / docs/sources/28.jpg SHA-256 aa8e1fb2d2aad66950493a29db7f80e828ef6811c8f925bd6eda9605e4c4e80f
 - id: transcription
   kind: other
-  title: Wikisource 官報（1896年04月27日）第11〜14コマの翻刻
+  title: Wikisource 官報（1896年04月27日）第10〜28コマの翻刻
   uri: https://ja.wikisource.org/wiki/%E5%AE%98%E5%A0%B1_%281896%E5%B9%B404%E6%9C%8827%E6%97%A5%29
+  glyphPreservation: unknown
+- id: jahis
+  kind: other
+  title: 名古屋大学 法令データベース 民法（明治二十九年法律第八十九号）
+  uri: https://jahis.law.nagoya-u.ac.jp/lawdb/l/129a0089
   glyphPreservation: unknown
 relations: []
 revisions:
