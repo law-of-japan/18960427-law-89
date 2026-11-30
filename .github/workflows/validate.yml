@@ -1,0 +1,14 @@
+name: Validate
+on:
+  pull_request:
+  push:
+    branches: [main]
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  law:
+    uses: law-of-japan/loj-validator/.github/workflows/validate-law.yml@1be397e29fdf76dc7e617a3000a8a5cbd128240b
+    with:
+      validator-ref: 1be397e29fdf76dc7e617a3000a8a5cbd128240b
+      change-base: ${{ github.event.pull_request.base.sha || (!github.event.created && github.event.before) || '' }}
