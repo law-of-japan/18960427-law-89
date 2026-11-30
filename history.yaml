@@ -10,7 +10,14 @@ sources:
   glyphPreservation: preserved
   fixed: docs/sources/10.jpg SHA-256 3a42171cb874d9d9f79f8b9566c7f1c602e9de0dd91e8f658751e84b236d4229 / docs/sources/11.jpg SHA-256 96f5a6ea6947afc045d2918f49309c11c449eeb290ca76dc544688f22aa1c021
     / docs/sources/12.jpg SHA-256 91e9368b22c34e10901e96737c1c52d71177dfbb334230c79dd63f61afdbc3e5 / docs/sources/13.jpg SHA-256 5fafd4df80581170cb6fdad5b1ebaf0d48d6a4998caf0482236c2b7bfd0a0f18
-    / docs/sources/14.jpg SHA-256 2537c2b8b0653dfef489adcbede2c4bb5c34f93309fadc13354b93c4351482a1
+    / docs/sources/14.jpg SHA-256 2537c2b8b0653dfef489adcbede2c4bb5c34f93309fadc13354b93c4351482a1 / docs/sources/15.jpg SHA-256 73c1ea7b4544fa85290d4d37aec644171c3d712252c7b7703abb2bc8a02d4f68
+    / docs/sources/16.jpg SHA-256 e73f6d4b3a6a2711d39af72bccd1cc27207d48edd264f4873afba8202f7d5a36 / docs/sources/17.jpg SHA-256 7446342bbee10915316c56392e282283745bb3cb504a53bb7b042085d37713b6
+    / docs/sources/18.jpg SHA-256 91c9cf85c889ffd618515c3a4e49de95e8b01d014169703c8f241cd4c28a89d9 / docs/sources/19.jpg SHA-256 aaeaf8624abbe68b21229a87b3c49f3768695455e5bedbbab3769801788a7ad1
+    / docs/sources/20.jpg SHA-256 d4acf682043c1340b8162b964edbc77b8e56a923c933f45efb77a5cf46807874 / docs/sources/21.jpg SHA-256 9817deafe3f2cbe735c5b84a89ac262d11cc8b6201b4be2fe80dc431eaadf3ae
+    / docs/sources/22.jpg SHA-256 e0129f9e4909ddf59b7c0d507542c1afca1fc4fbdc1dd7a02ac80908b761e4f9 / docs/sources/23.jpg SHA-256 d1028f153355e196862a0fcf8ba4faf106c45abee21c6daf1ddc91aa6c9df964
+    / docs/sources/24.jpg SHA-256 9abb953d797858557034a86b24a52f178e37dffededc17e26703010c4c387b03 / docs/sources/25.jpg SHA-256 5bbf553dc138f4c3226a4f7a3b398a3d71d990dd2aba97b24457bc0da2f49703
+    / docs/sources/26.jpg SHA-256 b31f820bd1170b9838a3c0ae0891f90afbae1d7204c769de5a517a564fb23dc1 / docs/sources/27.jpg SHA-256 42d64fcf108f98afb99d0f91eeae2967eebeab9b90a72a43643ba032056ccb85
+    / docs/sources/28.jpg SHA-256 aa8e1fb2d2aad66950493a29db7f80e828ef6811c8f925bd6eda9605e4c4e80f
 - id: transcription
   kind: other
   title: Wikisource 官報（1896年04月27日）第11〜14コマの翻刻
@@ -30,16 +37,14 @@ revisions:
   applicability:
     state: unsurveyed
   text:
-    status: partial
+    status: complete
     sources:
     - source: kanpo
-      locator: 号外2〜9頁
+      locator: 号外1〜36頁（第10〜28コマ）。別冊前の三規定、別冊目次、第一條〜第七百二十四條。
     glyphCheck: unverified
     correctionsSurveyed:
       state: unsurveyed
       reason: 官報正誤は未調査
-    gaps:
-    - text: 別冊前の規定および第百三十四條以降
     glyphNotes: versions/7m3x9k2t/glyphs.yaml
   status: active
 coverage:
