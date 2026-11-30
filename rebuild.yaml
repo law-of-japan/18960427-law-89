@@ -1,0 +1,261 @@
+schemaVersion: loj-rebuild/v1alpha1
+record:
+  id: 18960427-law-89
+legacy:
+  repository: https://github.com/law-of-japan/18960427-law-89
+  frozenAt: cb1c22639b905e3392f3bfb485ed52bd6b73c80d
+sourceChecks:
+- source: kanpo
+  glyphPreservation: preserved
+  evidence:
+  - source: kanpo
+    locator: 号外1〜9頁
+  note: 紙面画像を固定。Wikisourceの対応ページを下書きに使用。全字形と官報正誤は未照合。
+- source: transcription
+  glyphPreservation: unknown
+  evidence:
+  - source: transcription
+    locator: 底本第11〜14コマに対応するPage名前空間の翻刻
+  note: 本文入力の下書き。互換漢字の選択は個別の字体注記に候補として残した。
+mappings:
+- commit: cb1c22639b905e3392f3bfb485ed52bd6b73c80d
+  revisions: []
+  verification:
+    state: confirmed
+    reason: 条文ファイルを含まない。
+- commit: 75a8fec2e7df44c93bb7098f52f2aad826b4c0ea
+  revisions: []
+  verification:
+    state: confirmed
+    reason: 条文ファイルを含まない。
+- commit: e9cf3afc643cd7b648a458f3400d4e0ee89e2a4a
+  revisions:
+  - 7m3x9k2t
+  verification:
+    state: unverified
+    reason: 制定時本文の入力履歴。個別の対応は未確認。
+- commit: 05fd81b681c7966924af369d0013434c7c02fcc1
+  revisions:
+  - 7m3x9k2t
+  verification:
+    state: unverified
+    reason: 制定時本文の入力履歴。個別の対応は未確認。
+- commit: 1327a2899d5f9f51800430ea13c8ea0a35064840
+  revisions:
+  - 7m3x9k2t
+  verification:
+    state: unverified
+    reason: 制定時本文の入力履歴。個別の対応は未確認。
+- commit: bbb73da4c21867940bd201017ca5ab8140adcbce
+  revisions:
+  - 7m3x9k2t
+  verification:
+    state: unverified
+    reason: 制定時本文の入力履歴。個別の対応は未確認。
+- commit: 716c5fe64cf353539abdc70b7045624197eadc26
+  revisions:
+  - 7m3x9k2t
+  verification:
+    state: unverified
+    reason: 制定時本文の入力履歴。個別の対応は未確認。
+- commit: bf1cd359510066648d92159ec6bbf0d400ab240a
+  revisions:
+  - 7m3x9k2t
+  verification:
+    state: unverified
+    reason: 制定時本文の入力履歴。個別の対応は未確認。
+- commit: 2900ac4b905cf014d144d6006cd8b30a49cc94b5
+  revisions:
+  - 7m3x9k2t
+  verification:
+    state: unverified
+    reason: 制定時本文の入力履歴。個別の対応は未確認。
+- commit: ad488bb01f3093d3bc0ac47bee05647aa426e159
+  revisions:
+  - 7m3x9k2t
+  verification:
+    state: unverified
+    reason: 制定時本文の入力履歴。個別の対応は未確認。
+- commit: 570690384eb26938a4ae068d350a08bfb7aab4bd
+  revisions:
+  - 7m3x9k2t
+  verification:
+    state: unverified
+    reason: 制定時本文の入力履歴。個別の対応は未確認。
+- commit: a1246ee8d7bed312c993947bf6f50f12ba88ee56
+  revisions:
+  - 7m3x9k2t
+  verification:
+    state: unverified
+    reason: 制定時本文の入力履歴。個別の対応は未確認。
+- commit: dde0e679c820e773d2aa47eeacefc8b8b7512d82
+  revisions:
+  - 7m3x9k2t
+  verification:
+    state: unverified
+    reason: 制定時本文の入力履歴。個別の対応は未確認。
+- commit: 3c249a9a940cc298746c7067c4321f24ea4d4fd6
+  revisions:
+  - 7m3x9k2t
+  verification:
+    state: unverified
+    reason: 制定時本文の入力履歴。個別の対応は未確認。
+- commit: 3bd6954f570645cbfc0619e8a0e6621392e65ba3
+  revisions:
+  - 7m3x9k2t
+  verification:
+    state: unverified
+    reason: 制定時本文の入力履歴。個別の対応は未確認。
+- commit: 67e2e18291eb33867a3fa0c498a89d449332ae07
+  revisions:
+  - 7m3x9k2t
+  verification:
+    state: unverified
+    reason: 制定時本文の入力履歴。個別の対応は未確認。
+- commit: 6b06d26ccca49c6ed666856e54bc1b91ee0fbc1f
+  revisions:
+  - 7m3x9k2t
+  verification:
+    state: unverified
+    reason: 制定時本文の入力履歴。個別の対応は未確認。
+- commit: c70428c7a08bafae6ee049d6fe9abc72f5f29884
+  revisions:
+  - 7m3x9k2t
+  verification:
+    state: unverified
+    reason: 制定時本文の入力履歴。個別の対応は未確認。
+- commit: a5446494d65052cd91e735fd1325d73881167209
+  revisions:
+  - 7m3x9k2t
+  verification:
+    state: unverified
+    reason: 制定時本文の入力履歴。個別の対応は未確認。
+- commit: c80f6bf97c97d09da84bcfb2c5f764afe1573d63
+  revisions:
+  - 7m3x9k2t
+  verification:
+    state: unverified
+    reason: 制定時本文の入力履歴。個別の対応は未確認。
+- commit: cecee40f3fc1aeccf0257d2dea49d54178e197a3
+  revisions:
+  - 7m3x9k2t
+  verification:
+    state: unverified
+    reason: 制定時本文の入力履歴。個別の対応は未確認。
+- commit: dc5b922b96d713cd83565b2f5b09357dc8913179
+  revisions:
+  - 7m3x9k2t
+  verification:
+    state: unverified
+    reason: 制定時本文の入力履歴。個別の対応は未確認。
+- commit: b7a8ea4f46db3ce7dfae73591ad69a82b71fce23
+  revisions:
+  - 7m3x9k2t
+  verification:
+    state: unverified
+    reason: 制定時本文の入力履歴。個別の対応は未確認。
+- commit: ea9e092a2008c3f7d5b82cd701ca46788fe0c7df
+  revisions:
+  - 7m3x9k2t
+  verification:
+    state: unverified
+    reason: 制定時本文の入力履歴。個別の対応は未確認。
+- commit: 828a500d089f9781b1afebf3cbfb2a709027e4e7
+  revisions:
+  - 7m3x9k2t
+  verification:
+    state: unverified
+    reason: 制定時本文の入力履歴。個別の対応は未確認。
+- commit: f702f2ac33ba2f6f0c544304b659de7990fac711
+  revisions:
+  - 7m3x9k2t
+  verification:
+    state: unverified
+    reason: 制定時本文の入力履歴。個別の対応は未確認。
+- commit: 82ae49189152e3ab9018dc8feda27f8bc46be04e
+  revisions:
+  - 7m3x9k2t
+  verification:
+    state: unverified
+    reason: 制定時本文の入力履歴。個別の対応は未確認。
+- commit: 6fd14ebb7ad92ba6c7a27774031f4cd372bcb100
+  revisions:
+  - 7m3x9k2t
+  verification:
+    state: unverified
+    reason: 制定時本文の入力履歴。個別の対応は未確認。
+- commit: a628548aaed71459f9f7fbe26dad770b3b3bd0fc
+  revisions:
+  - 7m3x9k2t
+  verification:
+    state: unverified
+    reason: 制定時本文の入力履歴。個別の対応は未確認。
+- commit: 59050eff0eb8b65d1656ca865d996ff034158e75
+  revisions:
+  - 7m3x9k2t
+  verification:
+    state: unverified
+    reason: 制定時本文の入力履歴。個別の対応は未確認。
+- commit: 17694d1614e599b8b75789ab47d102df332e0921
+  revisions:
+  - 7m3x9k2t
+  verification:
+    state: unverified
+    reason: 制定時本文の入力履歴。個別の対応は未確認。
+- commit: e4abc3131228b5a14e466be9e0017fdda7814a33
+  revisions:
+  - 7m3x9k2t
+  verification:
+    state: unverified
+    reason: 制定時本文の入力履歴。個別の対応は未確認。
+- commit: 12c2744217d5fb0d72d04e9a340e8bdaec4fba09
+  revisions:
+  - 7m3x9k2t
+  verification:
+    state: unverified
+    reason: 制定時本文の入力履歴。個別の対応は未確認。
+- commit: af79e866b7dde63bbc277d205aac9c1d0f15cb78
+  revisions:
+  - 7m3x9k2t
+  verification:
+    state: unverified
+    reason: 制定時本文の入力履歴。個別の対応は未確認。
+- commit: 668ef160c56a43d704dd3f5885cc95f1da7f911e
+  revisions:
+  - 7m3x9k2t
+  verification:
+    state: unverified
+    reason: 制定時本文の入力履歴。個別の対応は未確認。
+- commit: 9b942581ea00e146a98b888f1a6285cc150c9144
+  revisions:
+  - 7m3x9k2t
+  verification:
+    state: unverified
+    reason: 制定時本文の入力履歴。個別の対応は未確認。
+- commit: 605f578ddd5c1399cf2bee12539d74e88750c803
+  revisions:
+  - 7m3x9k2t
+  verification:
+    state: unverified
+    reason: 制定時本文の入力履歴。個別の対応は未確認。
+- commit: da37dbc11641ca915e19181661b1d7773e11726e
+  revisions:
+  - 7m3x9k2t
+  verification:
+    state: unverified
+    reason: 制定時本文の入力履歴。個別の対応は未確認。
+pending: []
+differences:
+- revision: 7m3x9k2t
+  class: wording
+  node: 18960427-law-89/main/article/133
+  recorded: 附シタル
+  legacyText: 付シタル
+  legacy:
+    commit: da37dbc11641ca915e19181661b1d7773e11726e
+    path: part1/chapter4/section5.md
+  evidence:
+  - source: kanpo
+    locator: 号外9頁 第百三十三條
+  verification:
+    state: confirmed
