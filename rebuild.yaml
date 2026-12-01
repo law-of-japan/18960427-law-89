@@ -16,7 +16,7 @@ sourceChecks:
   evidence:
   - source: transcription
     locator: 第10〜28コマの翻刻
-  note: 本文入力の下書き。互換漢字の選択は個別の字体注記に候補として残した。
+  note: 本文入力の下書き。互換漢字は下書きに従わず、紙面の見本の目視で字ごとに決めた（docs/glyph-review.md）。
 - source: jahis
   glyphPreservation: unknown
   evidence:
