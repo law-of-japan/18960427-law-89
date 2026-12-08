@@ -1,4 +1,4 @@
-schemaVersion: loj/v1alpha2
+schemaVersion: loj/v1alpha3
 law:
   id: 18960427-law-89
   title: 民法
@@ -9,5 +9,3 @@ law:
 documents:
 - path: main.md
   parent: main
-unsupportedFeatures:
-- 第三百三十條第一項の三つの順位の表示番号「第一」「第二」「第三」（官報号外17頁）は、DISP-01 の号の表示番号に含まれない。
