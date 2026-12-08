@@ -18,6 +18,12 @@ sources:
     / docs/sources/24.jpg SHA-256 9abb953d797858557034a86b24a52f178e37dffededc17e26703010c4c387b03 / docs/sources/25.jpg SHA-256 5bbf553dc138f4c3226a4f7a3b398a3d71d990dd2aba97b24457bc0da2f49703
     / docs/sources/26.jpg SHA-256 b31f820bd1170b9838a3c0ae0891f90afbae1d7204c769de5a517a564fb23dc1 / docs/sources/27.jpg SHA-256 42d64fcf108f98afb99d0f91eeae2967eebeab9b90a72a43643ba032056ccb85
     / docs/sources/28.jpg SHA-256 aa8e1fb2d2aad66950493a29db7f80e828ef6811c8f925bd6eda9605e4c4e80f
+- id: kanpo-18980622
+  kind: promulgation
+  title: 明治三十一年六月二十二日官報第四千四百九十二號
+  uri: https://dl.ndl.go.jp/pid/2947781/1/1
+  glyphPreservation: preserved
+  fixed: docs/sources/kanpo-18980622-1.jpg SHA-256 63ee1036441b8a3e652b3c59fca5b432f60e8e2a3646866027a216c59cbc20fd
 - id: transcription
   kind: other
   title: Wikisource 官報（1896年04月27日）第10〜28コマの翻刻
@@ -34,11 +40,27 @@ revisions:
   label: 制定時
   origin: enactment
   effective:
-    state: unknown
-    reason: 施行期日を定める勅令と未照合
+    state: date
+    value: '1898-07-16'
+    raw: 明治三十一年七月十六日
+    precision: day
+    delegation:
+      raw: 此法律施行ノ期日ハ勅令ヲ以テ之ヲ定ム
+      evidence:
+      - source: kanpo
+        locator: 号外1頁（第10コマ） 制定文
+    determinedBy:
+      record:
+        id: qb53g6p458
+        label: 明治三十一年勅令第百二十三號
+      evidence:
+      - source: kanpo-18980622
+        locator: 1コマ 二八一頁 勅令第百二十三號「明治二十九年法律第八十九號民法第一編第二編第三編…ハ明治三十一年七月十六日ヨリ之ヲ施行ス」
+    evidence:
+    - source: kanpo-18980622
+      locator: 1コマ 二八一頁 勅令第百二十三號
     verification:
-      state: unverified
-      reason: 施行期日を定める勅令と未照合
+      state: confirmed
   applicability:
     state: unsurveyed
   text:
