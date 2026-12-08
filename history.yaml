@@ -24,6 +24,12 @@ sources:
   uri: https://dl.ndl.go.jp/pid/2947781/1/1
   glyphPreservation: preserved
   fixed: docs/sources/kanpo-18980622-1.jpg SHA-256 63ee1036441b8a3e652b3c59fca5b432f60e8e2a3646866027a216c59cbc20fd
+- id: kanpo-18980621
+  kind: promulgation
+  title: 明治三十一年六月二十一日官報號外
+  uri: https://dl.ndl.go.jp/pid/2947780/1/10
+  glyphPreservation: preserved
+  fixed: docs/sources/kanpo-18980621-10.jpg SHA-256 2f6f3ae03e8081ec252d928cf12e6b78c1749f41471ee91322745050cbd95363
 - id: transcription
   kind: other
   title: Wikisource 官報（1896年04月27日）第10〜28コマの翻刻
@@ -34,7 +40,59 @@ sources:
   title: 名古屋大学 法令データベース 民法（明治二十九年法律第八十九号）
   uri: https://jahis.law.nagoya-u.ac.jp/lawdb/l/129a0089
   glyphPreservation: unknown
-relations: []
+relations:
+- id: rel-m31-9
+  type: amends
+  from:
+    id: rbxfmts7nw
+    label: 明治三十一年法律第九號
+  promulgated:
+    state: date
+    value: '1898-06-21'
+    raw: 明治三十一年六月二十一日
+    precision: day
+    evidence:
+    - source: kanpo-18980621
+      locator: 10コマ 號外の発行日
+    verification:
+      state: confirmed
+  evidence:
+  - source: kanpo-18980621
+    locator: 10コマ 法律第九號
+  verification:
+    state: confirmed
+  status: active
+  items:
+  - id: i1
+    scope:
+      text: 民法第四編第五編別册ノ通之ヲ定ム
+    effective:
+      state: date
+      value: '1898-07-16'
+      raw: 明治三十一年七月十六日
+      precision: day
+      delegation:
+        raw: 此法律施行ノ期日ハ勅令ヲ以テ之ヲ定ム
+        evidence:
+        - source: kanpo-18980621
+          locator: 10コマ 法律第九號
+      determinedBy:
+        record:
+          id: qb53g6p458
+          label: 明治三十一年勅令第百二十三號
+        evidence:
+        - source: kanpo-18980622
+          locator: 1コマ 二八一頁 勅令第百二十三號「…明治三十一年法律第九號民法第四編第五編…ハ明治三十一年七月十六日ヨリ之ヲ施行ス」
+      evidence:
+      - source: kanpo-18980622
+        locator: 1コマ 二八一頁 勅令第百二十三號
+      verification:
+        state: confirmed
+    evidence:
+    - source: kanpo-18980621
+      locator: 10コマ 法律第九號
+    verification:
+      state: confirmed
 revisions:
 - id: 7m3x9k2t
   label: 制定時
@@ -73,6 +131,40 @@ revisions:
       state: unsurveyed
       reason: 官報正誤は未調査
     glyphNotes: versions/7m3x9k2t/glyphs.yaml
+  status: active
+- id: 6pjxqbkh
+  label: 明治31年法律第9号（第四編・第五編）による改正後
+  basedOn: 7m3x9k2t
+  basis:
+  - relation: rel-m31-9
+    items:
+    - i1
+  effective:
+    state: date
+    value: '1898-07-16'
+    raw: 明治三十一年七月十六日
+    precision: day
+    delegation:
+      raw: 此法律施行ノ期日ハ勅令ヲ以テ之ヲ定ム
+      evidence:
+      - source: kanpo-18980621
+        locator: 10コマ 法律第九號
+    determinedBy:
+      record:
+        id: qb53g6p458
+        label: 明治三十一年勅令第百二十三號
+      evidence:
+      - source: kanpo-18980622
+        locator: 1コマ 二八一頁 勅令第百二十三號「…明治三十一年法律第九號民法第四編第五編…ハ明治三十一年七月十六日ヨリ之ヲ施行ス」
+    evidence:
+    - source: kanpo-18980622
+      locator: 1コマ 二八一頁 勅令第百二十三號
+    verification:
+      state: confirmed
+  applicability:
+    state: unsurveyed
+  text:
+    status: absent
   status: active
 coverage:
   state: unconfirmed
