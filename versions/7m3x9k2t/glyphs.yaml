@@ -15105,7 +15105,7 @@ notes:
   field: display
 - id: g1437
   node: 18960427-law-89/toc
-  offset: 501
+  offset: 459
   recorded: 類
   kind: selected
   evidence:
@@ -15116,7 +15116,7 @@ notes:
     reason: 字ごとに1〜4か所の見本を紙面で目視して互換漢字の字形と確かめ（docs/glyph-review.md）、同じ活字として全箇所に当てはめた。見本以外の箇所は個別に確かめていない
 - id: g1450
   node: 18960427-law-89/toc
-  offset: 756
+  offset: 695
   recorded: 者
   kind: selected
   evidence:
@@ -15127,7 +15127,7 @@ notes:
     reason: 字ごとに1〜4か所の見本を紙面で目視して互換漢字の字形と確かめ（docs/glyph-review.md）、同じ活字として全箇所に当てはめた。見本以外の箇所は個別に確かめていない
 - id: g1451
   node: 18960427-law-89/toc
-  offset: 797
+  offset: 733
   recorded: 連
   kind: ambiguous
   candidates:
@@ -15142,7 +15142,7 @@ notes:
     reason: 互換漢字U+F99AはKS X 1001だけに由来し、日本の規格に字形の基準がないため、紙面の字形で選ばず統合漢字を置いた（law-of-japan/loj-spec#198）
 - id: g1455
   node: 18960427-law-89/toc
-  offset: 889
+  offset: 818
   recorded: 免
   kind: selected
   evidence:
@@ -15153,7 +15153,7 @@ notes:
     reason: 字ごとに1〜4か所の見本を紙面で目視して互換漢字の字形と確かめ（docs/glyph-review.md）、同じ活字として全箇所に当てはめた。見本以外の箇所は個別に確かめていない
 - id: g1458
   node: 18960427-law-89/toc
-  offset: 978
+  offset: 900
   recorded: 贈
   kind: selected
   evidence:
