@@ -29,7 +29,12 @@ sources:
   title: 明治三十一年六月二十一日官報號外
   uri: https://dl.ndl.go.jp/pid/2947780/1/10
   glyphPreservation: preserved
-  fixed: docs/sources/kanpo-18980621-10.jpg SHA-256 2f6f3ae03e8081ec252d928cf12e6b78c1749f41471ee91322745050cbd95363
+  fixed: docs/sources/kanpo-18980621-10.jpg SHA-256 2f6f3ae03e8081ec252d928cf12e6b78c1749f41471ee91322745050cbd95363 / docs/sources/kanpo-18980621-11.jpg SHA-256 d1cd033b058278b538ca316832df19201bd696febab79c8ccdc8a605cd2ec47d
+    / docs/sources/kanpo-18980621-12.jpg SHA-256 d7a7a6b509f2dab1b722210aa057981abbc9cab496be393127b9e1071572da74 / docs/sources/kanpo-18980621-13.jpg SHA-256 af1d00b5b33772283331d887469c0999c296a9fd861fbc231cc2aaeba524f810
+    / docs/sources/kanpo-18980621-14.jpg SHA-256 c35573cc45295bf886f127e4e4361672d1a24158a5dc3de41a8e1c132d2c65a6 / docs/sources/kanpo-18980621-15.jpg SHA-256 534bc6bf846abbfb0612fe3a8616fd45bf60d1b5ced1c28a297bb1337ccb0db9
+    / docs/sources/kanpo-18980621-16.jpg SHA-256 56f245f1d43c5406f15d17a91b81cc6026269f54f9a716bb1e773ee4a84d44e5 / docs/sources/kanpo-18980621-17.jpg SHA-256 ec01380cce244717c2b749fc8bb1584151a16f127342e6d87d3de554dfde9fed
+    / docs/sources/kanpo-18980621-18.jpg SHA-256 4fc693486e289a70ca78d0ebe08e38e2f10fb441b7f4b1af63153ae3420d9e85 / docs/sources/kanpo-18980621-19.jpg SHA-256 67196c5180f2f8514ec353e1fb1fc4b9f977e75b9d4752ff9f33c7115d298468
+    / docs/sources/kanpo-18980621-20.jpg SHA-256 d2151077bc47c2dd67d4cd72a1e8c96731f15bc0b7bc99aa1acd9b98d1810adb / docs/sources/kanpo-18980621-21.jpg SHA-256 94dd3cf47fea8a6c9ddcb386083a3dea4426ed8af4e137db64328f729b9d9070
 - id: transcription-m31
   kind: other
   title: Wikisource 官報（1898年06月21日）第10〜21コマの翻刻
@@ -174,7 +179,14 @@ revisions:
   applicability:
     state: unsurveyed
   text:
-    status: absent
+    status: complete
+    sources:
+    - source: kanpo
+      locator: 号外1〜36頁（第10〜28コマ）。別冊前の三規定、別冊目次、第一條〜第七百二十四條。
+    - source: kanpo-18980621
+      locator: 第10〜21コマ。別冊目次の第四編・第五編、第七百二十五條〜第千百四十六條。
+    glyphCheck: unverified
+    glyphNotes: versions/6pjxqbkh/glyphs.yaml
   status: active
 coverage:
   state: unconfirmed
