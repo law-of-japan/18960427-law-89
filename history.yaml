@@ -186,9 +186,12 @@ revisions:
     - source: kanpo-18980621
       locator: 第10〜21コマ。別冊目次の第四編・第五編、第七百二十五條〜第千百四十六條。
     glyphCheck: unverified
+    correctionsSurveyed:
+      state: unsurveyed
+      reason: 官報正誤は未調査
     glyphNotes: versions/6pjxqbkh/glyphs.yaml
   status: active
 coverage:
   state: unconfirmed
   knownGaps:
-  - text: 明治31年法律第9号による改正後の版（6pjxqbkh）の本文と、それより後の改正は未収録
+  - text: 明治31年法律第9号による改正後の版（6pjxqbkh）より後の改正は未収録
