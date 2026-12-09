@@ -1,0 +1,11 @@
+schemaVersion: loj/v1alpha3
+law:
+  id: 18960427-law-89
+  title: 民法
+  type: act
+  number: 法律第八十九號
+  promulgatedAt: '1896-04-27'
+  language: ja
+documents:
+- path: main.md
+  parent: main
