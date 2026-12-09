@@ -30,6 +30,16 @@ sources:
   uri: https://dl.ndl.go.jp/pid/2947780/1/10
   glyphPreservation: preserved
   fixed: docs/sources/kanpo-18980621-10.jpg SHA-256 2f6f3ae03e8081ec252d928cf12e6b78c1749f41471ee91322745050cbd95363
+- id: transcription-m31
+  kind: other
+  title: Wikisource 官報（1898年06月21日）第10〜21コマの翻刻
+  uri: https://ja.wikisource.org/wiki/%E5%AE%98%E5%A0%B1_(1898%E5%B9%B406%E6%9C%8821%E6%97%A5)
+  glyphPreservation: unknown
+- id: jahis-m31
+  kind: other
+  title: 名古屋大学 法令データベース 民法第四編第五編（明治三十一年法律第九号）
+  uri: https://jahis.law.nagoya-u.ac.jp/lawdb/l/131a0009
+  glyphPreservation: unknown
 - id: transcription
   kind: other
   title: Wikisource 官報（1896年04月27日）第10〜28コマの翻刻
