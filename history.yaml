@@ -55,6 +55,114 @@ sources:
   title: 名古屋大学 法令データベース 民法（明治二十九年法律第八十九号）
   uri: https://jahis.law.nagoya-u.ac.jp/lawdb/l/129a0089
   glyphPreservation: unknown
+- id: kanpo-19010413
+  kind: promulgation
+  title: 官報 第5330号 明治34年4月13日（国立国会図書館デジタルコレクション pid/2948627）
+  uri: https://dl.ndl.go.jp/pid/2948627/1/5
+  glyphPreservation: preserved
+  fixed: sha256:affa6f97e1173210d4074fe4f465bedc43c4ec564826b21b1e8cada5bcde580b image/jpeg 5コマ
+- id: kanpo-19020405
+  kind: promulgation
+  title: 官報 第5622号 明治35年4月5日（国立国会図書館デジタルコレクション pid/2948925）
+  uri: https://dl.ndl.go.jp/pid/2948925/1/1
+  glyphPreservation: preserved
+  fixed: sha256:d6ed91ea1469e4ffb59d8723362b569d260c3178eb39d9f9dd1db4a443845100 image/jpeg 1コマ
+- id: kanpo-19250401
+  kind: promulgation
+  title: 官報 第3780号 大正14年4月1日（国立国会図書館デジタルコレクション pid/2955928）
+  uri: https://dl.ndl.go.jp/pid/2955928/1/2
+  glyphPreservation: preserved
+  fixed: sha256:37562d888920d5724cebf61e3681be83bda698ec7e61fc2a21fa33a2c0419d2b image/jpeg 2コマ
+- id: kanpo-19261103
+  kind: promulgation
+  title: 官報 第4259号 大正15年11月3日（国立国会図書館デジタルコレクション pid/2956409）
+  uri: https://dl.ndl.go.jp/pid/2956409/1/1
+  glyphPreservation: preserved
+  fixed: sha256:a7dcb1b3e9f0c9e38b4a7ba129fa2219372e49c77fbcf78664b15d660aeab4a5 image/jpeg 1コマ
+- id: kanpo-19260424
+  kind: promulgation
+  title: 官報 号外 大正15年4月24日（国立国会図書館デジタルコレクション pid/2956249）
+  uri: https://dl.ndl.go.jp/pid/2956249/1/29
+  glyphPreservation: preserved
+  fixed: sha256:8752d6ab753f79a5aba57f6c93edb4f1d397519c88bd0fdd289cd132b9b2cc5f image/jpeg 29コマ
+- id: kanpo-19290503
+  kind: promulgation
+  title: 官報 第700号 昭和4年5月3日（国立国会図書館デジタルコレクション pid/2957166）
+  uri: https://dl.ndl.go.jp/pid/2957166/1/1
+  glyphPreservation: preserved
+  fixed: sha256:e22df0c05d4db78d5d695881583c5ff1864bd74ff5431927229471de697da06b image/jpeg 1コマ
+- id: kanpo-19380322
+  kind: promulgation
+  title: 官報 第3362号 昭和13年3月22日（国立国会図書館デジタルコレクション pid/2959851）
+  uri: https://dl.ndl.go.jp/pid/2959851/1/1
+  glyphPreservation: preserved
+  fixed: sha256:13f02957bc85426d95f8f8b6d25d854734be25b327e37cea772f3035dff5223d image/jpeg 1コマ; sha256:a07b41972af7bf820e406404888c0cc209ce911d94b9d805f114727118ed1bd8 image/jpeg 2コマ
+- id: kanpo-19380525
+  kind: promulgation
+  title: 官報 第3415号 昭和13年5月25日（国立国会図書館デジタルコレクション pid/2959906）
+  uri: https://dl.ndl.go.jp/pid/2959906/1/3
+  glyphPreservation: preserved
+  fixed: sha256:e2c5571c832e13d58451096bf5230e9ded5e8b6e86f95f743b4b52ac59ec19f0 image/jpeg 3コマ
+- id: kanpo-19410303
+  kind: promulgation
+  title: 官報 第4244号 昭和16年3月3日（国立国会図書館デジタルコレクション pid/2960742）
+  uri: https://dl.ndl.go.jp/pid/2960742/1/4
+  glyphPreservation: preserved
+  fixed: sha256:f8abd26df4777bf4b4257a3be29ff0c0ef38a5c1884c83fd7b0525a995f9cee3 image/jpeg 4コマ
+- id: kanpo-19420212
+  kind: promulgation
+  title: 官報 第4526号 昭和17年2月12日（国立国会図書館デジタルコレクション pid/2961028）
+  uri: https://dl.ndl.go.jp/pid/2961028/1/2
+  glyphPreservation: preserved
+  fixed: sha256:2598e5b71e9012ac5eefac2b5b37546e7466df93965bca17f370f508cb800a9e image/jpeg 2コマ
+- id: kanpo-19420218
+  kind: promulgation
+  title: 官報 第4531号 昭和17年2月18日（国立国会図書館デジタルコレクション pid/2961033）
+  uri: https://dl.ndl.go.jp/pid/2961033/1/5
+  glyphPreservation: preserved
+  fixed: sha256:ed9c93fef59736867936827b099d3c543b0608d8f08463593cc8cfe97ad0da2e image/jpeg 5コマ
+- id: kanpo-19461103
+  kind: promulgation
+  title: 官報 号外 昭和21年11月3日 日本国憲法（国立国会図書館デジタルコレクション pid/2962456）
+  uri: https://dl.ndl.go.jp/pid/2962456/1/2
+  glyphPreservation: preserved
+  fixed: sha256:490ad17ca0b8384645f1d7636b7ed238d3b76100c7d064cecfd329a90538b50c image/jpeg 1コマ; sha256:123e37df66c8bf1dd0cbb94423bef86a6b40865a11438e2b91b3b341edcc048d image/jpeg 2コマ; sha256:4c3036ef56794bcac27fc27636a76b8a8908382d24f9c58869013cdee0242d6a image/jpeg 11コマ
+- id: kanpo-19470416
+  kind: promulgation
+  title: 官報 第6074号 昭和22年4月16日（国立国会図書館デジタルコレクション pid/2962588）
+  uri: https://dl.ndl.go.jp/pid/2962588/1/1
+  glyphPreservation: preserved
+  fixed: sha256:f6e5171635a6a5a7c2c34095996e18495d852780d2aa2264e1fcf2db1344ae75 image/jpeg 1コマ; sha256:846410690d1a579f8617684b25e70acd6f7ed666538f328753a626479a1f1884 image/jpeg 3コマ; sha256:e1e3455095866d1c11ce536b951c4561d519b65dd2f4a866adbe92a5d94f7030 image/jpeg 4コマ
+- id: kanpo-19471222
+  kind: promulgation
+  title: 官報 第6283号 昭和22年12月22日（国立国会図書館デジタルコレクション pid/2962808）
+  uri: https://dl.ndl.go.jp/pid/2962808/1/1
+  glyphPreservation: preserved
+  fixed: sha256:aa92bf16bcba2e52e0111a17d2d94efce0c6d5bb3440682408a767150b0b8ddf image/jpeg 1コマ; sha256:638115cc25b9d691d57a1e7a0c4d77333cdf804611f057d86a494bdb74ff3cff image/jpeg 2コマ; sha256:038e17445b636ab4e657500fa8639eeb30071ba2fe497ae740869e56bcde6bc4 image/jpeg 3コマ; sha256:b110c14647ef073d76dca592886cfa52a5473a713b4711f550bde330cc092c64 image/jpeg 4コマ; sha256:3a73d84201a55a6a8167c491b7a2287ab25a6414b87a5ec67a33780ebc89d4a0 image/jpeg 5コマ; sha256:2e5280566fb5c630ee5425bbde6fddc6c20f6a98a9c80e3dcb6103224810ab22 image/jpeg 6コマ; sha256:9721abec39f07711633077a0195920d18c875a5cdfd45295e383eb87c44b4860 image/jpeg 7コマ
+- id: kanpo-19481221
+  kind: promulgation
+  title: 官報 第6582号 昭和23年12月21日（国立国会図書館デジタルコレクション pid/2963120）
+  uri: https://dl.ndl.go.jp/pid/2963120/1/1
+  glyphPreservation: preserved
+  fixed: sha256:bf84a48036cb9267840f367562a9a624f64d19507e1ecb454f3774b2974f66af image/jpeg 1コマ; sha256:5f4d1c1f66735da2816e89781888b3acda9b0ee7f35b4d18fac8e4b96240de50 image/jpeg 2コマ
+- id: kanpo-19490528
+  kind: promulgation
+  title: 官報 号外 昭和24年5月28日（国立国会図書館デジタルコレクション pid/2963251）
+  uri: https://dl.ndl.go.jp/pid/2963251/1/21
+  glyphPreservation: preserved
+  fixed: sha256:24b7bdc30ca9b69766cecfbf9eb512234e2358d95c5aa61ce82bc2761b8ad9aa image/jpeg 21コマ
+- id: kanpo-19490531
+  kind: promulgation
+  title: 官報 号外第56号 昭和24年5月31日（国立国会図書館デジタルコレクション pid/2963253）
+  uri: https://dl.ndl.go.jp/pid/2963253/1/30
+  glyphPreservation: preserved
+  fixed: sha256:b10c1230c1fd47771f5ffb563375951774e8df14c97d1e8ba84d86b2b3ba6af4 image/jpeg 30コマ; sha256:9d5a68a6ebef5c99dfe310f40c6205e217161ebe1087150e65a581732b1b429a image/jpeg 31コマ
+- id: kanpo-19500501
+  kind: promulgation
+  title: 官報 号外第37号 昭和25年5月1日（国立国会図書館デジタルコレクション pid/2963534）
+  uri: https://dl.ndl.go.jp/pid/2963534/1/10
+  glyphPreservation: preserved
+  fixed: sha256:cf462ef12211ffb99702e2e4026d3d77151c450e4f7a13e9b344a4d33a162f2b image/jpeg 10コマ; sha256:7c1f5f8593e805133731cbdc2c1c4f4ebf7306a1ec9255fc7166e59d572c6096 image/jpeg 11コマ
 - id: jahis-amend
   kind: other
   title: 名古屋大学 法令データベース 民法の改正法律の本文（明治34年法律第36号〜昭和25年法律第123号）
@@ -121,6 +229,664 @@ relations:
     evidence:
     - source: kanpo-18980621
       locator: 10コマ 法律第九號
+    verification:
+      state: confirmed
+- id: rel-m34-36
+  type: amends
+  from:
+    id: fssvzyaxg2
+    label: 民法中改正法律（明治三十四年法律第三十六号）
+  promulgated:
+    state: date
+    value: '1901-04-13'
+    raw: 明治三十四年四月十三日
+    precision: day
+    evidence:
+    - source: kanpo-19010413
+      locator: 5コマ 二八〇頁 官報の発行日
+    verification:
+      state: confirmed
+  evidence:
+  - source: kanpo-19010413
+    locator: 5コマ 二八〇頁 法律第三十六號
+  verification:
+    state: confirmed
+  status: active
+  items:
+  - id: i1
+    scope:
+      text: 民法第三百七十四條ニ左ノ一項ヲ加フ
+    effective:
+      state: derived
+      raw: 法律ハ公布ノ日ヨリ起算シ滿二十日ヲ經テ之ヲ施行ス
+      rule: 公布ノ日ヨリ起算シ滿二十日ヲ經テ
+      calc:
+        op: afterElapsed
+        unit: day
+        count: 20
+      base:
+        state: date
+        value: '1901-04-13'
+        raw: 明治三十四年四月十三日
+        precision: day
+        evidence:
+        - source: kanpo-19010413
+          locator: 5コマ 二八〇頁 官報の発行日
+        verification:
+          state: confirmed
+      value: '1901-05-03'
+      evidence:
+      - source: kanpo-18980621
+        locator: 21コマ 法例第一條
+      verification:
+        state: confirmed
+    evidence:
+    - source: kanpo-19010413
+      locator: 5コマ 二八〇頁 法律第三十六號
+    verification:
+      state: confirmed
+- id: rel-m35-37
+  type: amends
+  from:
+    id: qgfzwdxxeg
+    label: 民法中改正法律（明治三十五年法律第三十七号）
+  promulgated:
+    state: date
+    value: '1902-04-05'
+    raw: 明治三十五年四月五日
+    precision: day
+    evidence:
+    - source: kanpo-19020405
+      locator: 1コマ 一〇五頁 官報の発行日
+    verification:
+      state: confirmed
+  evidence:
+  - source: kanpo-19020405
+    locator: 1コマ 一〇五頁 法律第三十七號
+  verification:
+    state: confirmed
+  status: active
+  items:
+  - id: i1
+    scope:
+      text: 民法第七百四十三條ニ左ノ二項ヲ加フ
+    effective:
+      state: derived
+      raw: 法律ハ公布ノ日ヨリ起算シ滿二十日ヲ經テ之ヲ施行ス
+      rule: 公布ノ日ヨリ起算シ滿二十日ヲ經テ
+      calc:
+        op: afterElapsed
+        unit: day
+        count: 20
+      base:
+        state: date
+        value: '1902-04-05'
+        raw: 明治三十五年四月五日
+        precision: day
+        evidence:
+        - source: kanpo-19020405
+          locator: 1コマ 一〇五頁 官報の発行日
+        verification:
+          state: confirmed
+      value: '1902-04-25'
+      evidence:
+      - source: kanpo-18980621
+        locator: 21コマ 法例第一條
+      verification:
+        state: confirmed
+    evidence:
+    - source: kanpo-19020405
+      locator: 1コマ 一〇五頁 法律第三十七號
+    verification:
+      state: confirmed
+- id: rel-t14-42
+  type: amends
+  from:
+    id: nh9r4rxbdk
+    label: 外国人土地法（大正十四年法律第四十二号）
+  promulgated:
+    state: date
+    value: '1925-04-01'
+    raw: 大正十四年四月一日
+    precision: day
+    evidence:
+    - source: kanpo-19250401
+      locator: 2コマ 二頁 官報の発行日
+    verification:
+      state: confirmed
+  evidence:
+  - source: kanpo-19250401
+    locator: 2コマ 二頁 外國人土地法第十一條
+  verification:
+    state: confirmed
+  status: active
+  items:
+  - id: i1
+    scope:
+      text: 民法第九百九十條中「日本人ニ非サレハ享有スルコトヲ得サル權利ヲ有スル場合」ヲ「國籍ノ喪失ニ因リテ其有スル權利ヲ享有スルコトヲ得サルニ至リタル場合」ニ改メ「日本人ニ」ヲ削ル
+    effective:
+      state: date
+      value: '1926-11-10'
+      raw: 大正十五年十一月十日
+      precision: day
+      delegation:
+        raw: 本法施行ノ期日ハ勅令ヲ以テ之ヲ定ム
+        evidence:
+        - source: kanpo-19250401
+          locator: 2コマ 二頁 外國人土地法第七條
+      determinedBy:
+        record:
+          id: k8np8s0k84
+          label: 大正十五年勅令第三百三十二號
+        evidence:
+        - source: kanpo-19261103
+          locator: 1コマ 勅令第三百三十二號「外國人土地法ハ大正十五年十一月十日ヨリ之ヲ施行ス」
+      evidence:
+      - source: kanpo-19261103
+        locator: 1コマ 勅令第三百三十二號「外國人土地法ハ大正十五年十一月十日ヨリ之ヲ施行ス」
+      verification:
+        state: confirmed
+    evidence:
+    - source: kanpo-19250401
+      locator: 2コマ 二頁 外國人土地法第十一條
+    verification:
+      state: confirmed
+- id: rel-t15-69
+  type: amends
+  from:
+    id: gnts87kecf
+    label: 民法中改正法律（大正十五年法律第六十九号）
+  promulgated:
+    state: date
+    value: '1926-04-24'
+    raw: 大正十五年四月二十四日
+    precision: day
+    evidence:
+    - source: kanpo-19260424
+      locator: 29コマ 二二頁 官報の発行日
+    verification:
+      state: confirmed
+  evidence:
+  - source: kanpo-19260424
+    locator: 29コマ 二二頁 法律第六十九號
+  verification:
+    state: confirmed
+  status: active
+  items:
+  - id: i1
+    scope:
+      text: 第百五十條の全部の改正
+    effective:
+      state: date
+      value: '1929-10-01'
+      raw: 昭和四年十月一日
+      precision: day
+      delegation:
+        raw: 本法施行ノ期日ハ勅令ヲ以テ之ヲ定ム
+        evidence:
+        - source: kanpo-19260424
+          locator: 29コマ 二二頁 法律第六十九號附則
+      determinedBy:
+        record:
+          id: c051bv0nvg
+          label: 昭和四年勅令第百五號
+        evidence:
+        - source: kanpo-19290503
+          locator: 1コマ 勅令第百五號「左ノ法律ハ昭和四年十月一日ヨリ之ヲ施行ス」大正十五年法律第六十九號
+      evidence:
+      - source: kanpo-19290503
+        locator: 1コマ 勅令第百五號「左ノ法律ハ昭和四年十月一日ヨリ之ヲ施行ス」大正十五年法律第六十九號
+      verification:
+        state: confirmed
+    evidence:
+    - source: kanpo-19260424
+      locator: 29コマ 二二頁 法律第六十九號
+    verification:
+      state: confirmed
+- id: rel-s13-18
+  type: amends
+  from:
+    id: x90n32mzr7
+    label: 民法中改正法律（昭和十三年法律第十八号）
+  promulgated:
+    state: date
+    value: '1938-03-22'
+    raw: 昭和十三年三月二十二日
+    precision: day
+    evidence:
+    - source: kanpo-19380322
+      locator: 1コマ 六三三頁 官報の発行日
+    verification:
+      state: confirmed
+  evidence:
+  - source: kanpo-19380322
+    locator: 1〜2コマ 六三三〜六三四頁 法律第十八號
+  verification:
+    state: confirmed
+  status: active
+  items:
+  - id: i1
+    scope:
+      text: 第四十五條第一項及び第三項、第四十六條第二項、第四十八條第一項並びに第七十七條の改正並びに第九十七條ノ二及び第百七十四條ノ二の追加
+    effective:
+      state: date
+      value: '1938-06-01'
+      raw: 昭和十三年六月一日
+      precision: day
+      delegation:
+        raw: 本法施行ノ期日ハ勅令ヲ以テ之ヲ定ム
+        evidence:
+        - source: kanpo-19380322
+          locator: 2コマ 六三四頁 法律第十八號附則
+      determinedBy:
+        record:
+          id: d5t8eqk0vj
+          label: 昭和十三年勅令第三百七十二號
+        evidence:
+        - source: kanpo-19380525
+          locator: 3コマ 勅令第三百七十二號「昭和十三年法律第十八號ハ昭和十三年六月一日ヨリ之ヲ施行ス」
+      evidence:
+      - source: kanpo-19380525
+        locator: 3コマ 勅令第三百七十二號「昭和十三年法律第十八號ハ昭和十三年六月一日ヨリ之ヲ施行ス」
+      verification:
+        state: confirmed
+    evidence:
+    - source: kanpo-19380322
+      locator: 1〜2コマ 六三三〜六三四頁 法律第十八號
+    verification:
+      state: confirmed
+- id: rel-s16-21
+  type: amends
+  from:
+    id: 1kvzzb4ns8
+    label: 民法中改正法律（昭和十六年法律第二十一号）
+  promulgated:
+    state: date
+    value: '1941-03-03'
+    raw: 昭和十六年三月三日
+    precision: day
+    evidence:
+    - source: kanpo-19410303
+      locator: 4コマ 七〇頁 官報の発行日
+    verification:
+      state: confirmed
+  evidence:
+  - source: kanpo-19410303
+    locator: 4コマ 七〇頁 法律第二十一號
+  verification:
+    state: confirmed
+  status: active
+  items:
+  - id: i1
+    scope:
+      text: 第七百四十九條第三項中「若シ家族カ其催告ニ應セサルトキハ戶主ハ之ヲ離籍スルコトヲ得」ヲ「若シ家族カ正當ノ理由ナクシテ其催告ニ應セサルトキハ戶主ハ裁判所ノ許可ヲ得テ之ヲ離籍スルコトヲ得」ニ改ム
+    effective:
+      state: derived
+      raw: 本法ハ公布ノ日ヨリ之ヲ施行ス
+      rule: 公布ノ日ヨリ
+      calc:
+        op: sameDay
+      base:
+        state: date
+        value: '1941-03-03'
+        raw: 昭和十六年三月三日
+        precision: day
+        evidence:
+        - source: kanpo-19410303
+          locator: 4コマ 七〇頁 官報の発行日
+        verification:
+          state: confirmed
+      value: '1941-03-03'
+      evidence:
+      - source: kanpo-19410303
+        locator: 4コマ 七〇頁 法律第二十一號附則
+      verification:
+        state: confirmed
+    evidence:
+    - source: kanpo-19410303
+      locator: 4コマ 七〇頁 法律第二十一號
+    verification:
+      state: confirmed
+- id: rel-s17-7
+  type: amends
+  from:
+    id: 8r3b1xn1bx
+    label: 民法中改正法律（昭和十七年法律第七号）
+  promulgated:
+    state: date
+    value: '1942-02-12'
+    raw: 昭和十七年二月十二日
+    precision: day
+    evidence:
+    - source: kanpo-19420212
+      locator: 2コマ 二五四頁 官報の発行日
+    verification:
+      state: confirmed
+  evidence:
+  - source: kanpo-19420212
+    locator: 2コマ 二五四〜二五五頁 法律第七號
+  verification:
+    state: confirmed
+  status: active
+  items:
+  - id: i1
+    scope:
+      text: 目錄、第四編第四章第一節第二款の款名、第七百三十五條、第八百二十七條から第八百三十條まで、第八百三十五條、第八百三十六條第二項、第九百七十條第一項第四號、第九百七十四條、第九百九十五條及び第千四條の改正
+    effective:
+      state: date
+      value: '1942-03-01'
+      raw: 昭和十七年三月一日
+      precision: day
+      delegation:
+        raw: 本法施行ノ期日ハ勅令ヲ以テ之ヲ定ム
+        evidence:
+        - source: kanpo-19420212
+          locator: 2コマ 二五五頁 法律第七號附則第一條
+      determinedBy:
+        record:
+          id: 48zgvrd57z
+          label: 昭和十七年勅令第九十三號
+        evidence:
+        - source: kanpo-19420218
+          locator: 5コマ 四三七頁 勅令第九十三號「昭和十七年法律第七號ハ昭和十七年三月一日ヨリ之ヲ施行ス」
+      evidence:
+      - source: kanpo-19420218
+        locator: 5コマ 四三七頁 勅令第九十三號「昭和十七年法律第七號ハ昭和十七年三月一日ヨリ之ヲ施行ス」
+      verification:
+        state: confirmed
+    evidence:
+    - source: kanpo-19420212
+      locator: 2コマ 二五四〜二五五頁 法律第七號
+    verification:
+      state: confirmed
+- id: rel-s22-61
+  type: amends
+  from:
+    id: 6q71mk6fn9
+    label: 検察庁法（昭和二十二年法律第六十一号）
+  promulgated:
+    state: date
+    value: '1947-04-16'
+    raw: 昭和二十二年四月十六日
+    precision: day
+    evidence:
+    - source: kanpo-19470416
+      locator: 3コマ 二二頁 官報の発行日
+    verification:
+      state: confirmed
+  evidence:
+  - source: kanpo-19470416
+    locator: 4コマ 二三頁 檢察廳法第四十二條
+  verification:
+    state: confirmed
+  status: active
+  items:
+  - id: i1
+    scope:
+      text: 政令で特別の定をした場合を除いて、他の法律中「檢事」を「檢察官」に、「管轄裁判所ノ檢事」を「管轄裁判所ニ對應スル檢察廳ノ檢察官」に改める。
+    effective:
+      state: derived
+      raw: この法律は、日本國憲法施行の日から、これを施行する。
+      rule: 日本國憲法施行の日から、これを施行する。
+      calc:
+        op: sameDay
+      base:
+        state: derived
+        raw: この憲法は、公布の日から起算して六箇月を經過した日から、これを施行する。
+        rule: 公布の日から起算して六箇月を經過した日から、これを施行する。
+        calc:
+          op: afterElapsed
+          unit: month
+          count: 6
+        base:
+          state: date
+          value: '1946-11-03'
+          raw: 昭和二十一年十一月三日
+          precision: day
+          evidence:
+          - source: kanpo-19461103
+            locator: 1コマ 官報の発行日、2コマ 上諭の日付
+          verification:
+            state: confirmed
+        value: '1947-05-03'
+        evidence:
+        - source: kanpo-19461103
+          locator: 11コマ 日本国憲法第100条第1項
+        verification:
+          state: confirmed
+      value: '1947-05-03'
+      evidence:
+      - source: kanpo-19470416
+        locator: 4コマ 二三頁 檢察廳法第三十三條
+      verification:
+        state: confirmed
+    evidence:
+    - source: kanpo-19470416
+      locator: 4コマ 二三頁 檢察廳法第四十二條
+    verification:
+      state: confirmed
+- id: rel-s22-222
+  type: amends
+  from:
+    id: fdfwk5x6p7
+    label: 民法の一部を改正する法律（昭和二十二年法律第二百二十二号）
+  promulgated:
+    state: date
+    value: '1947-12-22'
+    raw: 昭和二十二年十二月二十二日
+    precision: day
+    evidence:
+    - source: kanpo-19471222
+      locator: 1コマ 229頁 官報の発行日
+    verification:
+      state: confirmed
+  evidence:
+  - source: kanpo-19471222
+    locator: 1〜7コマ 229〜241頁 法律第二百二十二号
+  verification:
+    state: confirmed
+  status: active
+  items:
+  - id: i1
+    scope:
+      text: 第一條を第一條ノ三とし、第一編中第一章の前に次の二條を加える。（中略）第四編及び第五編を次のように改める。
+    effective:
+      state: date
+      value: '1948-01-01'
+      raw: 昭和二十三年一月一日
+      precision: day
+      evidence:
+      - source: kanpo-19471222
+        locator: 7コマ 241頁 法律第二百二十二号附則第一條「この法律は、昭和二十三年一月一日から、これを施行する。」
+      verification:
+        state: confirmed
+    evidence:
+    - source: kanpo-19471222
+      locator: 1〜7コマ 229〜241頁 法律第二百二十二号
+    verification:
+      state: confirmed
+- id: rel-s23-260
+  type: amends
+  from:
+    id: h1adcm7mcz
+    label: 裁判所法の一部を改正する等の法律（昭和二十三年法律第二百六十号）
+  promulgated:
+    state: date
+    value: '1948-12-21'
+    raw: 昭和二十三年十二月二十一日
+    precision: day
+    evidence:
+    - source: kanpo-19481221
+      locator: 1コマ 201頁 官報の発行日
+    verification:
+      state: confirmed
+  evidence:
+  - source: kanpo-19481221
+    locator: 2コマ 203頁 法律第二百六十号第九條
+  verification:
+    state: confirmed
+  status: active
+  items:
+  - id: i1
+    scope:
+      text: 左に掲げる法律中「家事審判所」を「家庭裁判所」に改める。（民法（明治二十九年法律第八十九号））
+    effective:
+      state: date
+      value: '1949-01-01'
+      raw: 昭和二十四年一月一日
+      precision: day
+      evidence:
+      - source: kanpo-19481221
+        locator: 2コマ 203頁 法律第二百六十号附則第十條「この法律は、昭和二十四年一月一日から施行する。」
+      verification:
+        state: confirmed
+    evidence:
+    - source: kanpo-19481221
+      locator: 2コマ 203頁 法律第二百六十号第九條
+    verification:
+      state: confirmed
+- id: rel-s24-115
+  type: amends
+  from:
+    id: 06g0f5z2jq
+    label: 民法等の一部を改正する法律（昭和二十四年法律第百十五号）
+  promulgated:
+    state: date
+    value: '1949-05-28'
+    raw: 昭和二十四年五月二十八日
+    precision: day
+    evidence:
+    - source: kanpo-19490528
+      locator: 21コマ 23頁 官報の発行日
+    verification:
+      state: confirmed
+  evidence:
+  - source: kanpo-19490528
+    locator: 21コマ 23頁 法律第百十五号第一條
+  verification:
+    state: confirmed
+  status: active
+  items:
+  - id: i1
+    scope:
+      text: 第三百六條中第二号を第三号とし、第三号を第二号とする。第三百八條を第三百九條とし、第三百九條中但書を削り、同條を第三百八條とする。
+    effective:
+      state: derived
+      raw: この法律は、公布の日から施行する。
+      rule: 公布の日から
+      calc:
+        op: sameDay
+      base:
+        state: date
+        value: '1949-05-28'
+        raw: 昭和二十四年五月二十八日
+        precision: day
+        evidence:
+        - source: kanpo-19490528
+          locator: 21コマ 23頁 官報の発行日
+        verification:
+          state: confirmed
+      value: '1949-05-28'
+      evidence:
+      - source: kanpo-19490528
+        locator: 21コマ 23頁 法律第百十五号附則
+      verification:
+        state: confirmed
+    evidence:
+    - source: kanpo-19490528
+      locator: 21コマ 23頁 法律第百十五号第一條
+    verification:
+      state: confirmed
+- id: rel-s24-141
+  type: amends
+  from:
+    id: 78jnhhcn2x
+    label: 公証人法等の一部を改正する法律（昭和二十四年法律第百四十一号）
+  promulgated:
+    state: date
+    value: '1949-05-31'
+    raw: 昭和二十四年五月三十一日
+    precision: day
+    evidence:
+    - source: kanpo-19490531
+      locator: 30コマ 17頁 官報の発行日
+    verification:
+      state: confirmed
+  evidence:
+  - source: kanpo-19490531
+    locator: 31コマ 18頁 法律第百四十一号第二條
+  verification:
+    state: confirmed
+  status: active
+  items:
+  - id: i1
+    scope:
+      text: 第九百七十四條第四号中「筆生」を「書記」に改める。
+    effective:
+      state: date
+      value: '1949-06-01'
+      raw: 昭和二十四年六月一日
+      precision: day
+      evidence:
+      - source: kanpo-19490531
+        locator: 31コマ 18頁 法律第百四十一号附則第1項「この法律は、昭和二十四年六月一日から施行する。」
+      verification:
+        state: confirmed
+    evidence:
+    - source: kanpo-19490531
+      locator: 31コマ 18頁 法律第百四十一号第二條
+    verification:
+      state: confirmed
+- id: rel-s25-123
+  type: amends
+  from:
+    id: wrjkcqbvce
+    label: 精神衛生法（昭和二十五年法律第百二十三号）
+  promulgated:
+    state: date
+    value: '1950-05-01'
+    raw: 昭和二十五年五月一日
+    precision: day
+    evidence:
+    - source: kanpo-19500501
+      locator: 10コマ 4頁 官報の発行日
+    verification:
+      state: confirmed
+  evidence:
+  - source: kanpo-19500501
+    locator: 11コマ 7頁 精神衛生法附則第4項
+  verification:
+    state: confirmed
+  status: active
+  items:
+  - id: i1
+    scope:
+      text: 第八百五十八條第二項中「、又は私宅に監置す」を削る。
+    effective:
+      state: derived
+      raw: この法律は、公布の日から施行する。
+      rule: 公布の日から
+      calc:
+        op: sameDay
+      base:
+        state: date
+        value: '1950-05-01'
+        raw: 昭和二十五年五月一日
+        precision: day
+        evidence:
+        - source: kanpo-19500501
+          locator: 10コマ 4頁 官報の発行日
+        verification:
+          state: confirmed
+      value: '1950-05-01'
+      evidence:
+      - source: kanpo-19500501
+        locator: 11コマ 7頁 精神衛生法附則第1項
+      verification:
+        state: confirmed
+    evidence:
+    - source: kanpo-19500501
+      locator: 11コマ 7頁 精神衛生法附則第4項
     verification:
       state: confirmed
 revisions:
@@ -205,6 +971,692 @@ revisions:
       state: unsurveyed
       reason: 官報正誤は未調査
     glyphNotes: versions/6pjxqbkh/glyphs.yaml
+  status: active
+- id: jzwkfere
+  label: 明治34年法律第36号による改正後
+  basedOn: 6pjxqbkh
+  basis:
+  - relation: rel-m34-36
+    items:
+    - i1
+  effective:
+    state: derived
+    raw: 法律ハ公布ノ日ヨリ起算シ滿二十日ヲ經テ之ヲ施行ス
+    rule: 公布ノ日ヨリ起算シ滿二十日ヲ經テ
+    calc:
+      op: afterElapsed
+      unit: day
+      count: 20
+    base:
+      state: date
+      value: '1901-04-13'
+      raw: 明治三十四年四月十三日
+      precision: day
+      evidence:
+      - source: kanpo-19010413
+        locator: 5コマ 二八〇頁 官報の発行日
+      verification:
+        state: confirmed
+    value: '1901-05-03'
+    evidence:
+    - source: kanpo-18980621
+      locator: 21コマ 法例第一條
+    verification:
+      state: confirmed
+  applicability:
+    state: unsurveyed
+  text:
+    status: complete
+    sources:
+    - source: kanpo
+      locator: 号外1〜36頁（第10〜28コマ）。別冊前の三規定、別冊目次、第一條〜第七百二十四條。
+    - source: kanpo-18980621
+      locator: 第10〜21コマ。別冊目次の第四編・第五編、第七百二十五條〜第千百四十六條。
+    - source: kanpo-19010413
+      locator: 第5コマ。第三百七十四條第二項。
+    glyphCheck: unverified
+    correctionsSurveyed:
+      state: unsurveyed
+      reason: 官報正誤は未調査
+    glyphNotes: versions/jzwkfere/glyphs.yaml
+  status: active
+- id: p1x5zwk0
+  label: 明治35年法律第37号による改正後
+  basedOn: jzwkfere
+  basis:
+  - relation: rel-m35-37
+    items:
+    - i1
+  effective:
+    state: derived
+    raw: 法律ハ公布ノ日ヨリ起算シ滿二十日ヲ經テ之ヲ施行ス
+    rule: 公布ノ日ヨリ起算シ滿二十日ヲ經テ
+    calc:
+      op: afterElapsed
+      unit: day
+      count: 20
+    base:
+      state: date
+      value: '1902-04-05'
+      raw: 明治三十五年四月五日
+      precision: day
+      evidence:
+      - source: kanpo-19020405
+        locator: 1コマ 一〇五頁 官報の発行日
+      verification:
+        state: confirmed
+    value: '1902-04-25'
+    evidence:
+    - source: kanpo-18980621
+      locator: 21コマ 法例第一條
+    verification:
+      state: confirmed
+  applicability:
+    state: unsurveyed
+  text:
+    status: complete
+    sources:
+    - source: kanpo
+      locator: 号外1〜36頁（第10〜28コマ）。別冊前の三規定、別冊目次、第一條〜第七百二十四條。
+    - source: kanpo-18980621
+      locator: 第10〜21コマ。別冊目次の第四編・第五編、第七百二十五條〜第千百四十六條。
+    - source: kanpo-19010413
+      locator: 第5コマ。第三百七十四條第二項。
+    - source: kanpo-19020405
+      locator: 第1コマ。第七百四十三條第二項・第三項。
+    glyphCheck: unverified
+    correctionsSurveyed:
+      state: unsurveyed
+      reason: 官報正誤は未調査
+    glyphNotes: versions/p1x5zwk0/glyphs.yaml
+  status: active
+- id: 5kp96tjt
+  label: 大正14年法律第42号（外国人土地法）による改正後
+  basedOn: p1x5zwk0
+  basis:
+  - relation: rel-t14-42
+    items:
+    - i1
+  effective:
+    state: date
+    value: '1926-11-10'
+    raw: 大正十五年十一月十日
+    precision: day
+    delegation:
+      raw: 本法施行ノ期日ハ勅令ヲ以テ之ヲ定ム
+      evidence:
+      - source: kanpo-19250401
+        locator: 2コマ 二頁 外國人土地法第七條
+    determinedBy:
+      record:
+        id: k8np8s0k84
+        label: 大正十五年勅令第三百三十二號
+      evidence:
+      - source: kanpo-19261103
+        locator: 1コマ 勅令第三百三十二號「外國人土地法ハ大正十五年十一月十日ヨリ之ヲ施行ス」
+    evidence:
+    - source: kanpo-19261103
+      locator: 1コマ 勅令第三百三十二號「外國人土地法ハ大正十五年十一月十日ヨリ之ヲ施行ス」
+    verification:
+      state: confirmed
+  applicability:
+    state: unsurveyed
+  text:
+    status: complete
+    sources:
+    - source: kanpo
+      locator: 号外1〜36頁（第10〜28コマ）。別冊前の三規定、別冊目次、第一條〜第七百二十四條。
+    - source: kanpo-18980621
+      locator: 第10〜21コマ。別冊目次の第四編・第五編、第七百二十五條〜第千百四十六條。
+    - source: kanpo-19010413
+      locator: 第5コマ。第三百七十四條第二項。
+    - source: kanpo-19020405
+      locator: 第1コマ。第七百四十三條第二項・第三項。
+    - source: kanpo-19250401
+      locator: 第2コマ。第九百九十條第二項の改正部分。
+    glyphCheck: unverified
+    correctionsSurveyed:
+      state: unsurveyed
+      reason: 官報正誤は未調査
+    glyphNotes: versions/5kp96tjt/glyphs.yaml
+  status: active
+- id: yy5w25dk
+  label: 大正15年法律第69号による改正後
+  basedOn: 5kp96tjt
+  basis:
+  - relation: rel-t15-69
+    items:
+    - i1
+  effective:
+    state: date
+    value: '1929-10-01'
+    raw: 昭和四年十月一日
+    precision: day
+    delegation:
+      raw: 本法施行ノ期日ハ勅令ヲ以テ之ヲ定ム
+      evidence:
+      - source: kanpo-19260424
+        locator: 29コマ 二二頁 法律第六十九號附則
+    determinedBy:
+      record:
+        id: c051bv0nvg
+        label: 昭和四年勅令第百五號
+      evidence:
+      - source: kanpo-19290503
+        locator: 1コマ 勅令第百五號「左ノ法律ハ昭和四年十月一日ヨリ之ヲ施行ス」大正十五年法律第六十九號
+    evidence:
+    - source: kanpo-19290503
+      locator: 1コマ 勅令第百五號「左ノ法律ハ昭和四年十月一日ヨリ之ヲ施行ス」大正十五年法律第六十九號
+    verification:
+      state: confirmed
+  applicability:
+    state: unsurveyed
+  text:
+    status: complete
+    sources:
+    - source: kanpo
+      locator: 号外1〜36頁（第10〜28コマ）。別冊前の三規定、別冊目次、第一條〜第七百二十四條。
+    - source: kanpo-18980621
+      locator: 第10〜21コマ。別冊目次の第四編・第五編、第七百二十五條〜第千百四十六條。
+    - source: kanpo-19010413
+      locator: 第5コマ。第三百七十四條第二項。
+    - source: kanpo-19020405
+      locator: 第1コマ。第七百四十三條第二項・第三項。
+    - source: kanpo-19250401
+      locator: 第2コマ。第九百九十條第二項の改正部分。
+    - source: kanpo-19260424
+      locator: 第29コマ。第百五十條。
+    glyphCheck: unverified
+    correctionsSurveyed:
+      state: unsurveyed
+      reason: 官報正誤は未調査
+    glyphNotes: versions/yy5w25dk/glyphs.yaml
+  status: active
+- id: q1knap76
+  label: 昭和13年法律第18号による改正後
+  basedOn: yy5w25dk
+  basis:
+  - relation: rel-s13-18
+    items:
+    - i1
+  effective:
+    state: date
+    value: '1938-06-01'
+    raw: 昭和十三年六月一日
+    precision: day
+    delegation:
+      raw: 本法施行ノ期日ハ勅令ヲ以テ之ヲ定ム
+      evidence:
+      - source: kanpo-19380322
+        locator: 2コマ 六三四頁 法律第十八號附則
+    determinedBy:
+      record:
+        id: d5t8eqk0vj
+        label: 昭和十三年勅令第三百七十二號
+      evidence:
+      - source: kanpo-19380525
+        locator: 3コマ 勅令第三百七十二號「昭和十三年法律第十八號ハ昭和十三年六月一日ヨリ之ヲ施行ス」
+    evidence:
+    - source: kanpo-19380525
+      locator: 3コマ 勅令第三百七十二號「昭和十三年法律第十八號ハ昭和十三年六月一日ヨリ之ヲ施行ス」
+    verification:
+      state: confirmed
+  applicability:
+    state: unsurveyed
+  text:
+    status: complete
+    sources:
+    - source: kanpo
+      locator: 号外1〜36頁（第10〜28コマ）。別冊前の三規定、別冊目次、第一條〜第七百二十四條。
+    - source: kanpo-18980621
+      locator: 第10〜21コマ。別冊目次の第四編・第五編、第七百二十五條〜第千百四十六條。
+    - source: kanpo-19010413
+      locator: 第5コマ。第三百七十四條第二項。
+    - source: kanpo-19020405
+      locator: 第1コマ。第七百四十三條第二項・第三項。
+    - source: kanpo-19250401
+      locator: 第2コマ。第九百九十條第二項の改正部分。
+    - source: kanpo-19260424
+      locator: 第29コマ。第百五十條。
+    - source: kanpo-19380322
+      locator: 第1〜2コマ。第四十五條、第四十六條第二項、第四十八條第一項、第七十七條の改正部分、第九十七條ノ二、第百七十四條ノ二。
+    glyphCheck: unverified
+    correctionsSurveyed:
+      state: unsurveyed
+      reason: 官報正誤は未調査
+    glyphNotes: versions/q1knap76/glyphs.yaml
+  status: active
+- id: ne357jv5
+  label: 昭和16年法律第21号による改正後
+  basedOn: q1knap76
+  basis:
+  - relation: rel-s16-21
+    items:
+    - i1
+  effective:
+    state: derived
+    raw: 本法ハ公布ノ日ヨリ之ヲ施行ス
+    rule: 公布ノ日ヨリ
+    calc:
+      op: sameDay
+    base:
+      state: date
+      value: '1941-03-03'
+      raw: 昭和十六年三月三日
+      precision: day
+      evidence:
+      - source: kanpo-19410303
+        locator: 4コマ 七〇頁 官報の発行日
+      verification:
+        state: confirmed
+    value: '1941-03-03'
+    evidence:
+    - source: kanpo-19410303
+      locator: 4コマ 七〇頁 法律第二十一號附則
+    verification:
+      state: confirmed
+  applicability:
+    state: unsurveyed
+  text:
+    status: complete
+    sources:
+    - source: kanpo
+      locator: 号外1〜36頁（第10〜28コマ）。別冊前の三規定、別冊目次、第一條〜第七百二十四條。
+    - source: kanpo-18980621
+      locator: 第10〜21コマ。別冊目次の第四編・第五編、第七百二十五條〜第千百四十六條。
+    - source: kanpo-19010413
+      locator: 第5コマ。第三百七十四條第二項。
+    - source: kanpo-19020405
+      locator: 第1コマ。第七百四十三條第二項・第三項。
+    - source: kanpo-19250401
+      locator: 第2コマ。第九百九十條第二項の改正部分。
+    - source: kanpo-19260424
+      locator: 第29コマ。第百五十條。
+    - source: kanpo-19380322
+      locator: 第1〜2コマ。第四十五條、第四十六條第二項、第四十八條第一項、第七十七條の改正部分、第九十七條ノ二、第百七十四條ノ二。
+    - source: kanpo-19410303
+      locator: 第4コマ。第七百四十九條第三項の改正部分。
+    glyphCheck: unverified
+    correctionsSurveyed:
+      state: unsurveyed
+      reason: 官報正誤は未調査
+    glyphNotes: versions/ne357jv5/glyphs.yaml
+  status: active
+- id: 25mta5wk
+  label: 昭和17年法律第7号による改正後
+  basedOn: ne357jv5
+  basis:
+  - relation: rel-s17-7
+    items:
+    - i1
+  effective:
+    state: date
+    value: '1942-03-01'
+    raw: 昭和十七年三月一日
+    precision: day
+    delegation:
+      raw: 本法施行ノ期日ハ勅令ヲ以テ之ヲ定ム
+      evidence:
+      - source: kanpo-19420212
+        locator: 2コマ 二五五頁 法律第七號附則第一條
+    determinedBy:
+      record:
+        id: 48zgvrd57z
+        label: 昭和十七年勅令第九十三號
+      evidence:
+      - source: kanpo-19420218
+        locator: 5コマ 四三七頁 勅令第九十三號「昭和十七年法律第七號ハ昭和十七年三月一日ヨリ之ヲ施行ス」
+    evidence:
+    - source: kanpo-19420218
+      locator: 5コマ 四三七頁 勅令第九十三號「昭和十七年法律第七號ハ昭和十七年三月一日ヨリ之ヲ施行ス」
+    verification:
+      state: confirmed
+  applicability:
+    state: unsurveyed
+  text:
+    status: complete
+    sources:
+    - source: kanpo
+      locator: 号外1〜36頁（第10〜28コマ）。別冊前の三規定、別冊目次、第一條〜第七百二十四條。
+    - source: kanpo-18980621
+      locator: 第10〜21コマ。別冊目次の第四編・第五編、第七百二十五條〜第千百四十六條。
+    - source: kanpo-19010413
+      locator: 第5コマ。第三百七十四條第二項。
+    - source: kanpo-19020405
+      locator: 第1コマ。第七百四十三條第二項・第三項。
+    - source: kanpo-19250401
+      locator: 第2コマ。第九百九十條第二項の改正部分。
+    - source: kanpo-19260424
+      locator: 第29コマ。第百五十條。
+    - source: kanpo-19380322
+      locator: 第1〜2コマ。第四十五條、第四十六條第二項、第四十八條第一項、第七十七條の改正部分、第九十七條ノ二、第百七十四條ノ二。
+    - source: kanpo-19410303
+      locator: 第4コマ。第七百四十九條第三項の改正部分。
+    - source: kanpo-19420212
+      locator: 第2コマ。目錄・款名、第七百三十五條、第八百三十五條、第九百七十條第一項第四號、第九百七十四條第二項、第九百九十五條第二項ほか法律第七號の改正部分。
+    glyphCheck: unverified
+    correctionsSurveyed:
+      state: unsurveyed
+      reason: 官報正誤は未調査
+    glyphNotes: versions/25mta5wk/glyphs.yaml
+  status: active
+- id: bc5ta77w
+  label: 昭和22年法律第61号（検察庁法）による改正後
+  basedOn: 25mta5wk
+  basis:
+  - relation: rel-s22-61
+    items:
+    - i1
+  effective:
+    state: derived
+    raw: この法律は、日本國憲法施行の日から、これを施行する。
+    rule: 日本國憲法施行の日から、これを施行する。
+    calc:
+      op: sameDay
+    base:
+      state: derived
+      raw: この憲法は、公布の日から起算して六箇月を經過した日から、これを施行する。
+      rule: 公布の日から起算して六箇月を經過した日から、これを施行する。
+      calc:
+        op: afterElapsed
+        unit: month
+        count: 6
+      base:
+        state: date
+        value: '1946-11-03'
+        raw: 昭和二十一年十一月三日
+        precision: day
+        evidence:
+        - source: kanpo-19461103
+          locator: 1コマ 官報の発行日、2コマ 上諭の日付
+        verification:
+          state: confirmed
+      value: '1947-05-03'
+      evidence:
+      - source: kanpo-19461103
+        locator: 11コマ 日本国憲法第100条第1項
+      verification:
+        state: confirmed
+    value: '1947-05-03'
+    evidence:
+    - source: kanpo-19470416
+      locator: 4コマ 二三頁 檢察廳法第三十三條
+    verification:
+      state: confirmed
+  applicability:
+    state: unsurveyed
+  text:
+    status: complete
+    sources:
+    - source: kanpo
+      locator: 号外1〜36頁（第10〜28コマ）。別冊前の三規定、別冊目次、第一條〜第七百二十四條。
+    - source: kanpo-18980621
+      locator: 第10〜21コマ。別冊目次の第四編・第五編、第七百二十五條〜第千百四十六條。
+    - source: kanpo-19010413
+      locator: 第5コマ。第三百七十四條第二項。
+    - source: kanpo-19020405
+      locator: 第1コマ。第七百四十三條第二項・第三項。
+    - source: kanpo-19250401
+      locator: 第2コマ。第九百九十條第二項の改正部分。
+    - source: kanpo-19260424
+      locator: 第29コマ。第百五十條。
+    - source: kanpo-19380322
+      locator: 第1〜2コマ。第四十五條、第四十六條第二項、第四十八條第一項、第七十七條の改正部分、第九十七條ノ二、第百七十四條ノ二。
+    - source: kanpo-19410303
+      locator: 第4コマ。第七百四十九條第三項の改正部分。
+    - source: kanpo-19420212
+      locator: 第2コマ。目錄・款名、第七百三十五條、第八百三十五條、第九百七十條第一項第四號、第九百七十四條第二項、第九百九十五條第二項ほか法律第七號の改正部分。
+    - source: kanpo-19470416
+      locator: 第4コマ。「檢事」を「檢察官」に改めた部分。
+    glyphCheck: unverified
+    correctionsSurveyed:
+      state: unsurveyed
+      reason: 官報正誤は未調査
+    glyphNotes: versions/bc5ta77w/glyphs.yaml
+  status: active
+- id: ste97acs
+  label: 昭和22年法律第222号による改正後
+  basedOn: bc5ta77w
+  basis:
+  - relation: rel-s22-222
+    items:
+    - i1
+  effective:
+    state: date
+    value: '1948-01-01'
+    raw: 昭和二十三年一月一日
+    precision: day
+    evidence:
+    - source: kanpo-19471222
+      locator: 7コマ 241頁 法律第二百二十二号附則第一條「この法律は、昭和二十三年一月一日から、これを施行する。」
+    verification:
+      state: confirmed
+  applicability:
+    state: unsurveyed
+  text:
+    status: complete
+    sources:
+    - source: kanpo
+      locator: 号外1〜36頁（第10〜28コマ）。別冊前の三規定、別冊目次、第一條〜第七百二十四條。
+    - source: kanpo-19010413
+      locator: 第5コマ。第三百七十四條第二項。
+    - source: kanpo-19260424
+      locator: 第29コマ。第百五十條。
+    - source: kanpo-19380322
+      locator: 第1〜2コマ。第四十五條、第四十六條第二項、第四十八條第一項、第七十七條の改正部分、第九十七條ノ二、第百七十四條ノ二。
+    - source: kanpo-19470416
+      locator: 第4コマ。「檢事」を「檢察官」に改めた部分。
+    - source: kanpo-19471222
+      locator: 第1〜7コマ。別冊目次の第四編・第五編、第一條、第一條ノ二、第十四條乃至第十八條、第百五十九條ノ二、第七百二十五條〜第千四十四條、その他の第一編〜第三編の改正部分。
+    glyphCheck: unverified
+    correctionsSurveyed:
+      state: unsurveyed
+      reason: 官報正誤は未調査
+    glyphNotes: versions/ste97acs/glyphs.yaml
+  status: active
+- id: 6fx7vm76
+  label: 昭和23年法律第260号（裁判所法の一部を改正する等の法律）による改正後
+  basedOn: ste97acs
+  basis:
+  - relation: rel-s23-260
+    items:
+    - i1
+  effective:
+    state: date
+    value: '1949-01-01'
+    raw: 昭和二十四年一月一日
+    precision: day
+    evidence:
+    - source: kanpo-19481221
+      locator: 2コマ 203頁 法律第二百六十号附則第十條「この法律は、昭和二十四年一月一日から施行する。」
+    verification:
+      state: confirmed
+  applicability:
+    state: unsurveyed
+  text:
+    status: complete
+    sources:
+    - source: kanpo
+      locator: 号外1〜36頁（第10〜28コマ）。別冊前の三規定、別冊目次、第一條〜第七百二十四條。
+    - source: kanpo-19010413
+      locator: 第5コマ。第三百七十四條第二項。
+    - source: kanpo-19260424
+      locator: 第29コマ。第百五十條。
+    - source: kanpo-19380322
+      locator: 第1〜2コマ。第四十五條、第四十六條第二項、第四十八條第一項、第七十七條の改正部分、第九十七條ノ二、第百七十四條ノ二。
+    - source: kanpo-19470416
+      locator: 第4コマ。「檢事」を「檢察官」に改めた部分。
+    - source: kanpo-19471222
+      locator: 第1〜7コマ。別冊目次の第四編・第五編、第一條、第一條ノ二、第十四條乃至第十八條、第百五十九條ノ二、第七百二十五條〜第千四十四條、その他の第一編〜第三編の改正部分。
+    - source: kanpo-19481221
+      locator: 第2コマ。「家事審判所」を「家庭裁判所」に改めた部分。
+    glyphCheck: unverified
+    correctionsSurveyed:
+      state: unsurveyed
+      reason: 官報正誤は未調査
+    glyphNotes: versions/6fx7vm76/glyphs.yaml
+  status: active
+- id: xmpanc5p
+  label: 昭和24年法律第115号による改正後
+  basedOn: 6fx7vm76
+  basis:
+  - relation: rel-s24-115
+    items:
+    - i1
+  effective:
+    state: derived
+    raw: この法律は、公布の日から施行する。
+    rule: 公布の日から
+    calc:
+      op: sameDay
+    base:
+      state: date
+      value: '1949-05-28'
+      raw: 昭和二十四年五月二十八日
+      precision: day
+      evidence:
+      - source: kanpo-19490528
+        locator: 21コマ 23頁 官報の発行日
+      verification:
+        state: confirmed
+    value: '1949-05-28'
+    evidence:
+    - source: kanpo-19490528
+      locator: 21コマ 23頁 法律第百十五号附則
+    verification:
+      state: confirmed
+  applicability:
+    state: unsurveyed
+  text:
+    status: complete
+    sources:
+    - source: kanpo
+      locator: 号外1〜36頁（第10〜28コマ）。別冊前の三規定、別冊目次、第一條〜第七百二十四條。
+    - source: kanpo-19010413
+      locator: 第5コマ。第三百七十四條第二項。
+    - source: kanpo-19260424
+      locator: 第29コマ。第百五十條。
+    - source: kanpo-19380322
+      locator: 第1〜2コマ。第四十五條、第四十六條第二項、第四十八條第一項、第七十七條の改正部分、第九十七條ノ二、第百七十四條ノ二。
+    - source: kanpo-19470416
+      locator: 第4コマ。「檢事」を「檢察官」に改めた部分。
+    - source: kanpo-19471222
+      locator: 第1〜7コマ。別冊目次の第四編・第五編、第一條、第一條ノ二、第十四條乃至第十八條、第百五十九條ノ二、第七百二十五條〜第千四十四條、その他の第一編〜第三編の改正部分。
+    - source: kanpo-19481221
+      locator: 第2コマ。「家事審判所」を「家庭裁判所」に改めた部分。
+    - source: kanpo-19490528
+      locator: 第21コマ。第三百六條の号の順序、第三百八條、第三百九條。
+    glyphCheck: unverified
+    correctionsSurveyed:
+      state: unsurveyed
+      reason: 官報正誤は未調査
+    glyphNotes: versions/xmpanc5p/glyphs.yaml
+  status: active
+- id: smphxg00
+  label: 昭和24年法律第141号（公証人法等の一部を改正する法律）による改正後
+  basedOn: xmpanc5p
+  basis:
+  - relation: rel-s24-141
+    items:
+    - i1
+  effective:
+    state: date
+    value: '1949-06-01'
+    raw: 昭和二十四年六月一日
+    precision: day
+    evidence:
+    - source: kanpo-19490531
+      locator: 31コマ 18頁 法律第百四十一号附則第1項「この法律は、昭和二十四年六月一日から施行する。」
+    verification:
+      state: confirmed
+  applicability:
+    state: unsurveyed
+  text:
+    status: complete
+    sources:
+    - source: kanpo
+      locator: 号外1〜36頁（第10〜28コマ）。別冊前の三規定、別冊目次、第一條〜第七百二十四條。
+    - source: kanpo-19010413
+      locator: 第5コマ。第三百七十四條第二項。
+    - source: kanpo-19260424
+      locator: 第29コマ。第百五十條。
+    - source: kanpo-19380322
+      locator: 第1〜2コマ。第四十五條、第四十六條第二項、第四十八條第一項、第七十七條の改正部分、第九十七條ノ二、第百七十四條ノ二。
+    - source: kanpo-19470416
+      locator: 第4コマ。「檢事」を「檢察官」に改めた部分。
+    - source: kanpo-19471222
+      locator: 第1〜7コマ。別冊目次の第四編・第五編、第一條、第一條ノ二、第十四條乃至第十八條、第百五十九條ノ二、第七百二十五條〜第千四十四條、その他の第一編〜第三編の改正部分。
+    - source: kanpo-19481221
+      locator: 第2コマ。「家事審判所」を「家庭裁判所」に改めた部分。
+    - source: kanpo-19490528
+      locator: 第21コマ。第三百六條の号の順序、第三百八條、第三百九條。
+    - source: kanpo-19490531
+      locator: 第31コマ。第九百七十四條第四号の改正部分。
+    glyphCheck: unverified
+    correctionsSurveyed:
+      state: unsurveyed
+      reason: 官報正誤は未調査
+    glyphNotes: versions/smphxg00/glyphs.yaml
+  status: active
+- id: d1jgvfhm
+  label: 昭和25年法律第123号（精神衛生法）による改正後
+  basedOn: smphxg00
+  basis:
+  - relation: rel-s25-123
+    items:
+    - i1
+  effective:
+    state: derived
+    raw: この法律は、公布の日から施行する。
+    rule: 公布の日から
+    calc:
+      op: sameDay
+    base:
+      state: date
+      value: '1950-05-01'
+      raw: 昭和二十五年五月一日
+      precision: day
+      evidence:
+      - source: kanpo-19500501
+        locator: 10コマ 4頁 官報の発行日
+      verification:
+        state: confirmed
+    value: '1950-05-01'
+    evidence:
+    - source: kanpo-19500501
+      locator: 11コマ 7頁 精神衛生法附則第1項
+    verification:
+      state: confirmed
+  applicability:
+    state: unsurveyed
+  text:
+    status: complete
+    sources:
+    - source: kanpo
+      locator: 号外1〜36頁（第10〜28コマ）。別冊前の三規定、別冊目次、第一條〜第七百二十四條。
+    - source: kanpo-19010413
+      locator: 第5コマ。第三百七十四條第二項。
+    - source: kanpo-19260424
+      locator: 第29コマ。第百五十條。
+    - source: kanpo-19380322
+      locator: 第1〜2コマ。第四十五條、第四十六條第二項、第四十八條第一項、第七十七條の改正部分、第九十七條ノ二、第百七十四條ノ二。
+    - source: kanpo-19470416
+      locator: 第4コマ。「檢事」を「檢察官」に改めた部分。
+    - source: kanpo-19471222
+      locator: 第1〜7コマ。別冊目次の第四編・第五編、第一條、第一條ノ二、第十四條乃至第十八條、第百五十九條ノ二、第七百二十五條〜第千四十四條、その他の第一編〜第三編の改正部分。
+    - source: kanpo-19481221
+      locator: 第2コマ。「家事審判所」を「家庭裁判所」に改めた部分。
+    - source: kanpo-19490528
+      locator: 第21コマ。第三百六條の号の順序、第三百八條、第三百九條。
+    - source: kanpo-19490531
+      locator: 第31コマ。第九百七十四條第四号の改正部分。
+    - source: kanpo-19500501
+      locator: 第11コマ。第八百五十八條第二項の改正部分。
+    glyphCheck: unverified
+    correctionsSurveyed:
+      state: unsurveyed
+      reason: 官報正誤は未調査
+    glyphNotes: versions/d1jgvfhm/glyphs.yaml
   status: active
 coverage:
   state: unconfirmed
