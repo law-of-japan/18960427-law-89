@@ -1,0 +1,226 @@
+[
+  {
+    "file": "kanpo-19010413-5.jpg",
+    "url": "https://dl.ndl.go.jp/api/iiif/2948627/R0000005/full/full/0/default.jpg",
+    "retrieved": "2026-12-27",
+    "sha256": "affa6f97e1173210d4074fe4f465bedc43c4ec564826b21b1e8cada5bcde580b",
+    "size": 3027506
+  },
+  {
+    "file": "kanpo-19020405-1.jpg",
+    "url": "https://dl.ndl.go.jp/api/iiif/2948925/R0000001/full/full/0/default.jpg",
+    "retrieved": "2026-12-27",
+    "sha256": "d6ed91ea1469e4ffb59d8723362b569d260c3178eb39d9f9dd1db4a443845100",
+    "size": 3792313
+  },
+  {
+    "file": "kanpo-19250401-2.jpg",
+    "url": "https://dl.ndl.go.jp/api/iiif/2955928/R0000002/full/full/0/default.jpg",
+    "retrieved": "2026-12-27",
+    "sha256": "37562d888920d5724cebf61e3681be83bda698ec7e61fc2a21fa33a2c0419d2b",
+    "size": 3096279
+  },
+  {
+    "file": "kanpo-19261103-1.jpg",
+    "url": "https://dl.ndl.go.jp/api/iiif/2956409/R0000001/full/full/0/default.jpg",
+    "retrieved": "2026-12-27",
+    "sha256": "a7dcb1b3e9f0c9e38b4a7ba129fa2219372e49c77fbcf78664b15d660aeab4a5",
+    "size": 4013657
+  },
+  {
+    "file": "kanpo-19260424-29.jpg",
+    "url": "https://dl.ndl.go.jp/api/iiif/2956249/R0000029/full/full/0/default.jpg",
+    "retrieved": "2026-12-27",
+    "sha256": "8752d6ab753f79a5aba57f6c93edb4f1d397519c88bd0fdd289cd132b9b2cc5f",
+    "size": 4477606
+  },
+  {
+    "file": "kanpo-19290503-1.jpg",
+    "url": "https://dl.ndl.go.jp/api/iiif/2957166/R0000001/full/full/0/default.jpg",
+    "retrieved": "2026-12-27",
+    "sha256": "e22df0c05d4db78d5d695881583c5ff1864bd74ff5431927229471de697da06b",
+    "size": 2775757
+  },
+  {
+    "file": "kanpo-19380322-1.jpg",
+    "url": "https://dl.ndl.go.jp/api/iiif/2959851/R0000001/full/full/0/default.jpg",
+    "retrieved": "2026-12-27",
+    "sha256": "13f02957bc85426d95f8f8b6d25d854734be25b327e37cea772f3035dff5223d",
+    "size": 4696341
+  },
+  {
+    "file": "kanpo-19380322-2.jpg",
+    "url": "https://dl.ndl.go.jp/api/iiif/2959851/R0000002/full/full/0/default.jpg",
+    "retrieved": "2026-12-27",
+    "sha256": "a07b41972af7bf820e406404888c0cc209ce911d94b9d805f114727118ed1bd8",
+    "size": 3069228
+  },
+  {
+    "file": "kanpo-19380525-3.jpg",
+    "url": "https://dl.ndl.go.jp/api/iiif/2959906/R0000003/full/full/0/default.jpg",
+    "retrieved": "2026-12-27",
+    "sha256": "e2c5571c832e13d58451096bf5230e9ded5e8b6e86f95f743b4b52ac59ec19f0",
+    "size": 3141022
+  },
+  {
+    "file": "kanpo-19410303-4.jpg",
+    "url": "https://dl.ndl.go.jp/api/iiif/2960742/R0000004/full/full/0/default.jpg",
+    "retrieved": "2026-12-27",
+    "sha256": "f8abd26df4777bf4b4257a3be29ff0c0ef38a5c1884c83fd7b0525a995f9cee3",
+    "size": 3012368
+  },
+  {
+    "file": "kanpo-19420212-2.jpg",
+    "url": "https://dl.ndl.go.jp/api/iiif/2961028/R0000002/full/full/0/default.jpg",
+    "retrieved": "2026-12-27",
+    "sha256": "2598e5b71e9012ac5eefac2b5b37546e7466df93965bca17f370f508cb800a9e",
+    "size": 3152922
+  },
+  {
+    "file": "kanpo-19420218-5.jpg",
+    "url": "https://dl.ndl.go.jp/api/iiif/2961033/R0000005/full/full/0/default.jpg",
+    "retrieved": "2026-12-27",
+    "sha256": "ed9c93fef59736867936827b099d3c543b0608d8f08463593cc8cfe97ad0da2e",
+    "size": 2997554
+  },
+  {
+    "file": "kanpo-19470416-1.jpg",
+    "url": "https://dl.ndl.go.jp/api/iiif/2962588/R0000001/full/full/0/default.jpg",
+    "retrieved": "2026-12-27",
+    "sha256": "f6e5171635a6a5a7c2c34095996e18495d852780d2aa2264e1fcf2db1344ae75",
+    "size": 4664002
+  },
+  {
+    "file": "kanpo-19470416-3.jpg",
+    "url": "https://dl.ndl.go.jp/api/iiif/2962588/R0000003/full/full/0/default.jpg",
+    "retrieved": "2026-12-27",
+    "sha256": "846410690d1a579f8617684b25e70acd6f7ed666538f328753a626479a1f1884",
+    "size": 3341448
+  },
+  {
+    "file": "kanpo-19470416-4.jpg",
+    "url": "https://dl.ndl.go.jp/api/iiif/2962588/R0000004/full/full/0/default.jpg",
+    "retrieved": "2026-12-27",
+    "sha256": "e1e3455095866d1c11ce536b951c4561d519b65dd2f4a866adbe92a5d94f7030",
+    "size": 3380774
+  },
+  {
+    "file": "kanpo-19471222-1.jpg",
+    "url": "https://dl.ndl.go.jp/api/iiif/2962808/R0000001/full/full/0/default.jpg",
+    "retrieved": "2026-12-27",
+    "sha256": "aa92bf16bcba2e52e0111a17d2d94efce0c6d5bb3440682408a767150b0b8ddf",
+    "size": 4386795
+  },
+  {
+    "file": "kanpo-19471222-2.jpg",
+    "url": "https://dl.ndl.go.jp/api/iiif/2962808/R0000002/full/full/0/default.jpg",
+    "retrieved": "2026-12-27",
+    "sha256": "638115cc25b9d691d57a1e7a0c4d77333cdf804611f057d86a494bdb74ff3cff",
+    "size": 3635927
+  },
+  {
+    "file": "kanpo-19471222-3.jpg",
+    "url": "https://dl.ndl.go.jp/api/iiif/2962808/R0000003/full/full/0/default.jpg",
+    "retrieved": "2026-12-27",
+    "sha256": "038e17445b636ab4e657500fa8639eeb30071ba2fe497ae740869e56bcde6bc4",
+    "size": 3825316
+  },
+  {
+    "file": "kanpo-19471222-4.jpg",
+    "url": "https://dl.ndl.go.jp/api/iiif/2962808/R0000004/full/full/0/default.jpg",
+    "retrieved": "2026-12-27",
+    "sha256": "b110c14647ef073d76dca592886cfa52a5473a713b4711f550bde330cc092c64",
+    "size": 3700484
+  },
+  {
+    "file": "kanpo-19471222-5.jpg",
+    "url": "https://dl.ndl.go.jp/api/iiif/2962808/R0000005/full/full/0/default.jpg",
+    "retrieved": "2026-12-27",
+    "sha256": "3a73d84201a55a6a8167c491b7a2287ab25a6414b87a5ec67a33780ebc89d4a0",
+    "size": 3835442
+  },
+  {
+    "file": "kanpo-19471222-6.jpg",
+    "url": "https://dl.ndl.go.jp/api/iiif/2962808/R0000006/full/full/0/default.jpg",
+    "retrieved": "2026-12-27",
+    "sha256": "2e5280566fb5c630ee5425bbde6fddc6c20f6a98a9c80e3dcb6103224810ab22",
+    "size": 3863578
+  },
+  {
+    "file": "kanpo-19471222-7.jpg",
+    "url": "https://dl.ndl.go.jp/api/iiif/2962808/R0000007/full/full/0/default.jpg",
+    "retrieved": "2026-12-27",
+    "sha256": "9721abec39f07711633077a0195920d18c875a5cdfd45295e383eb87c44b4860",
+    "size": 3828989
+  },
+  {
+    "file": "kanpo-19481221-1.jpg",
+    "url": "https://dl.ndl.go.jp/api/iiif/2963120/R0000001/full/full/0/default.jpg",
+    "retrieved": "2026-12-27",
+    "sha256": "bf84a48036cb9267840f367562a9a624f64d19507e1ecb454f3774b2974f66af",
+    "size": 4296785
+  },
+  {
+    "file": "kanpo-19481221-2.jpg",
+    "url": "https://dl.ndl.go.jp/api/iiif/2963120/R0000002/full/full/0/default.jpg",
+    "retrieved": "2026-12-27",
+    "sha256": "5f4d1c1f66735da2816e89781888b3acda9b0ee7f35b4d18fac8e4b96240de50",
+    "size": 3619987
+  },
+  {
+    "file": "kanpo-19490528-21.jpg",
+    "url": "https://dl.ndl.go.jp/api/iiif/2963251/R0000021/full/full/0/default.jpg",
+    "retrieved": "2026-12-27",
+    "sha256": "24b7bdc30ca9b69766cecfbf9eb512234e2358d95c5aa61ce82bc2761b8ad9aa",
+    "size": 3776660
+  },
+  {
+    "file": "kanpo-19490531-30.jpg",
+    "url": "https://dl.ndl.go.jp/api/iiif/2963253/R0000030/full/full/0/default.jpg",
+    "retrieved": "2026-12-27",
+    "sha256": "b10c1230c1fd47771f5ffb563375951774e8df14c97d1e8ba84d86b2b3ba6af4",
+    "size": 3766455
+  },
+  {
+    "file": "kanpo-19490531-31.jpg",
+    "url": "https://dl.ndl.go.jp/api/iiif/2963253/R0000031/full/full/0/default.jpg",
+    "retrieved": "2026-12-27",
+    "sha256": "9d5a68a6ebef5c99dfe310f40c6205e217161ebe1087150e65a581732b1b429a",
+    "size": 3768756
+  },
+  {
+    "file": "kanpo-19500501-10.jpg",
+    "url": "https://dl.ndl.go.jp/api/iiif/2963534/R0000010/full/full/0/default.jpg",
+    "retrieved": "2026-12-27",
+    "sha256": "cf462ef12211ffb99702e2e4026d3d77151c450e4f7a13e9b344a4d33a162f2b",
+    "size": 3871517
+  },
+  {
+    "file": "kanpo-19500501-11.jpg",
+    "url": "https://dl.ndl.go.jp/api/iiif/2963534/R0000011/full/full/0/default.jpg",
+    "retrieved": "2026-12-27",
+    "sha256": "7c1f5f8593e805133731cbdc2c1c4f4ebf7306a1ec9255fc7166e59d572c6096",
+    "size": 3976630
+  },
+  {
+    "file": "kanpo-19461103-1.jpg",
+    "url": "https://dl.ndl.go.jp/api/iiif/2962456/R0000001/full/full/0/default.jpg",
+    "retrieved": "2026-12-26",
+    "sha256": "490ad17ca0b8384645f1d7636b7ed238d3b76100c7d064cecfd329a90538b50c",
+    "size": 2320233
+  },
+  {
+    "file": "kanpo-19461103-2.jpg",
+    "url": "https://dl.ndl.go.jp/api/iiif/2962456/R0000002/full/full/0/default.jpg",
+    "retrieved": "2026-12-26",
+    "sha256": "123e37df66c8bf1dd0cbb94423bef86a6b40865a11438e2b91b3b341edcc048d",
+    "size": 2548025
+  },
+  {
+    "file": "kanpo-19461103-11.jpg",
+    "url": "https://dl.ndl.go.jp/api/iiif/2962456/R0000011/full/full/0/default.jpg",
+    "retrieved": "2026-12-26",
+    "sha256": "4c3036ef56794bcac27fc27636a76b8a8908382d24f9c58869013cdee0242d6a",
+    "size": 2375541
+  }
+]
