@@ -6,19 +6,16 @@ legacy:
   frozenAt: cb1c22639b905e3392f3bfb485ed52bd6b73c80d
 sourceChecks:
 - source: kanpo
-  glyphPreservation: preserved
   evidence:
   - source: kanpo
     locator: 号外1〜36頁
   note: 紙面画像を固定。Wikisourceの対応ページを下書きに使用。全字形と官報正誤は未照合。
 - source: transcription
-  glyphPreservation: unknown
   evidence:
   - source: transcription
     locator: 第10〜28コマの翻刻
   note: 本文入力の下書き。互換漢字は下書きに従わず、紙面の見本の目視で字ごとに決めた（docs/glyph-review.md）。
 - source: jahis
-  glyphPreservation: unknown
   evidence:
   - source: jahis
     locator: 制定時の旧字体本文・第一條から第七百二十四條
